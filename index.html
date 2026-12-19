@@ -189,7 +189,7 @@ ol.steps li.hd::before,ol.steps li.hd::after{display:none}
 <header class="top"><div class="wrap">
   <div class="eyebrow">Kochbuch &middot; <span id="total"></span> &middot; <a href="b12.html">Vitamin B12 &amp; Eisen →</a> &middot; <a href="wochenplan.html">Wochenplan &amp; Einkauf →</a></div>
   <h1>Unser Kochbuch</h1>
-  <p class="lede">Gesammelte Rezepte aus dem Trello-Board „Foodporn“, Reis- &amp; Gemüserezepte von REWE und Rezepte aus Kochbüchern, nach Regionen sortiert. Wo es ein Original gibt, ist es verlinkt.</p>
+  <p class="lede">Gesammelte Rezepte, nach Regionen sortiert. Wo es ein Original gibt, ist es verlinkt.</p>
 </div></header>
 
 <div class="tools"><div class="wrap toolrow">
@@ -427,7 +427,7 @@ function paint(){
 }
 
 /* ---- Verdrahtung ---- */
-document.getElementById('total').textContent = R.length + ' Rezepte aus Trello, REWE & Kochbüchern';
+document.getElementById('total').textContent = R.length + ' Rezepte';
 document.getElementById('chips').innerHTML =
   TAGS.filter(t => R.some(r => (r.tags||[]).includes(t)))
       .map(t => `<button class="chip" aria-pressed="false" data-tag="${t}">${t}</button>`).join('');
