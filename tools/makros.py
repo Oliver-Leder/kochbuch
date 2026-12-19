@@ -262,8 +262,8 @@ def grams(line):
     return (raw, g), nut
 
 def load():
-    s = open('index.html', encoding='utf-8').read().split('\n')
-    line = next(l for l in s if l.startswith('const R_REWE = '))
+    line = open('rewe.js', encoding='utf-8').read()
+    line = line[line.index('window.R_REWE = '):]
     rewe = json.loads(line[line.index('['):line.rindex(']') + 1])
     t = open('rezepte.js', encoding='utf-8').read()
     trello = json.loads(t[t.index('= [') + 2:t.rindex(']') + 1])

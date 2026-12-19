@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<script src="login.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wochenplan &amp; Einkauf · Kochbuch</title>
+<link rel="stylesheet" href="plan.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <div class="eyebrow"><a href="index.html">← Kochbuch</a> &middot; <a href="b12.html">Vitamin B12 &amp; Eisen</a></div>
+  <h1>Wochenplan &amp; Einkauf</h1>
+  <div class="ptabs">
+    <button data-tab="plan" class="chip" aria-pressed="true">🗓 Wochenplan</button>
+    <button data-tab="shop" class="chip" aria-pressed="false">🛒 Einkaufsliste</button>
+  </div>
+</div></header>
+
+<main class="wrap"><div id="planpage"></div></main>
+
+<footer class="site"><div class="wrap">
+  Plan und Einkaufsliste werden in diesem Browser gespeichert. Nährwerte pro Portion, geschätzt aus den Zutaten.
+  · <a href="#" onclick="kochbuchLogout();return false">Abmelden</a>
+</div></footer>
+
+<script src="rezepte.js"></script>
+<script src="naehrwerte.js"></script>
+<script src="makros.js"></script>
+<script src="rewe.js"></script>
+<script src="kern.js"></script>
+<script src="plan.js"></script>
+</body>
+</html>
