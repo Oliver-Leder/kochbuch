@@ -2428,5 +2428,324 @@ window.NAEHRWERTE = {
 "BLS C234000"
 ]
 ]
+},
+"avocadobrot-spiegelei": {
+"fe": 2.9,
+"b12": 2.4,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Werte überwiegend als Richtwerte geschätzt",
+"top_b12": [
+[
+"Hühnerei roh",
+1.48,
+"BLS E111100"
+],
+[
+"Räucherlachs",
+0.9,
+"Richtwert, geschätzt"
+]
+],
+"top_fe": [
+[
+"Vollkornbrot",
+1.25,
+"Richtwert, geschätzt"
+],
+[
+"Hühnerei roh",
+0.99,
+"BLS E111100"
+],
+[
+"Avocado",
+0.5,
+"Richtwert, geschätzt"
+]
+]
+},
+"blumenkohleintopf-linsen": {
+"fe": 6.7,
+"b12": 0.2,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Werte überwiegend als Richtwerte geschätzt",
+"top_b12": [
+[
+"Halloumi",
+0.25,
+"Richtwert, geschätzt"
+]
+],
+"top_fe": [
+[
+"Linsen getrocknet",
+4.0,
+"Richtwert, geschätzt"
+],
+[
+"Vollkornbaguette",
+1.08,
+"Richtwert, geschätzt"
+],
+[
+"Lauch",
+0.6,
+"Richtwert, geschätzt"
+]
+]
+},
+"suesskartoffel-tex-mex-salat": {
+"fe": 4.2,
+"b12": 0.1,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Werte überwiegend als Richtwerte geschätzt",
+"top_b12": [
+[
+"Joghurt mild, mind. 3,5 % Fett",
+0.1,
+"BLS M141300"
+]
+],
+"top_fe": [
+[
+"Süßkartoffel",
+1.5,
+"Richtwert, geschätzt"
+],
+[
+"Kidneybohne reif, Konserve, abgetropft",
+1.31,
+"BLS H742902"
+],
+[
+"Avocado",
+0.4,
+"Richtwert, geschätzt"
+]
+]
+},
+"indisches-kartoffelcurry": {
+"fe": 5.4,
+"b12": 0.2,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Werte überwiegend als Richtwerte geschätzt",
+"top_b12": [
+[
+"Joghurt mild, mind. 3,5 % Fett",
+0.2,
+"BLS M141300"
+]
+],
+"top_fe": [
+[
+"Rote Linsen getrocknet",
+3.25,
+"Richtwert, geschätzt"
+],
+[
+"Tomate Konserve",
+1.08,
+"BLS G560900"
+],
+[
+"Kartoffel",
+0.7,
+"Richtwert, geschätzt"
+]
+]
+},
+"linsennudeln-kuerbissauce": {
+"fe": 7.1,
+"b12": 0.2,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Werte überwiegend als Richtwerte geschätzt",
+"top_b12": [
+[
+"Feta",
+0.2,
+"Richtwert, geschätzt"
+]
+],
+"top_fe": [
+[
+"Rote-Linsen-Nudeln",
+4.2,
+"Richtwert, geschätzt"
+],
+[
+"Thymian getrocknet",
+1.24,
+"USDA"
+],
+[
+"Hokkaidokürbis",
+1.2,
+"Richtwert, geschätzt"
+]
+]
+},
+"ofengemuese-sesam-dip": {
+"fe": 6.8,
+"b12": 0.4,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Werte überwiegend als Richtwerte geschätzt",
+"top_b12": [
+[
+"Joghurt mild, mind. 3,5 % Fett",
+0.4,
+"BLS M141300"
+]
+],
+"top_fe": [
+[
+"Zatar",
+2.5,
+"Richtwert, geschätzt"
+],
+[
+"Tahin (Sesampaste)",
+1.6,
+"Richtwert, geschätzt"
+],
+[
+"Süßkartoffel",
+1.35,
+"Richtwert, geschätzt"
+]
+]
+},
+"feldsalat-ofen-zucchini": {
+"fe": 2.2,
+"b12": 0.4,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Werte überwiegend als Richtwerte geschätzt",
+"top_b12": [
+[
+"Parmesan",
+0.38,
+"Richtwert, geschätzt"
+]
+],
+"top_fe": [
+[
+"Zucchini",
+0.5,
+"Richtwert, geschätzt"
+],
+[
+"Feldsalat",
+0.5,
+"Richtwert, geschätzt"
+],
+[
+"Rote Bete",
+0.4,
+"Richtwert, geschätzt"
+]
+]
+},
+"kuerbissuppe-wuerz-topping": {
+"fe": 4.0,
+"b12": 0.1,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Werte überwiegend als Richtwerte geschätzt",
+"top_b12": [
+[
+"Joghurt mild, mind. 3,5 % Fett",
+0.1,
+"BLS M141300"
+]
+],
+"top_fe": [
+[
+"Hokkaidokürbis",
+1.0,
+"Richtwert, geschätzt"
+],
+[
+"Kichererbse Konserve",
+0.97,
+"Richtwert, geschätzt"
+],
+[
+"Tomate Konserve",
+0.54,
+"BLS G560900"
+]
+]
+},
+"carrot-cake-muffins-skyr": {
+"fe": 0.9,
+"b12": 0.4,
+"per": "Stück",
+"n": 12,
+"note": "12 Stück laut Rezept, pro Stück gerechnet; Werte überwiegend als Richtwerte geschätzt",
+"top_b12": [
+[
+"Hühnerei roh",
+0.25,
+"BLS E111100"
+],
+[
+"Skyr",
+0.1,
+"Richtwert, geschätzt"
+],
+[
+"Joghurt mild, mind. 3,5 % Fett",
+0.07,
+"BLS M141300"
+]
+],
+"top_fe": [
+[
+"Haselnuss",
+0.38,
+"Richtwert, geschätzt"
+],
+[
+"Dinkel Vollkornmehl",
+0.33,
+"Richtwert, geschätzt"
+],
+[
+"Hühnerei roh",
+0.16,
+"BLS E111100"
+]
+]
+},
+"schokocreme-vanille-erdbeeren": {
+"fe": 3.2,
+"b12": 0.0,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Werte überwiegend als Richtwerte geschätzt",
+"top_b12": [],
+"top_fe": [
+[
+"Zartbitterschokolade 70 %",
+1.1,
+"Richtwert, geschätzt"
+],
+[
+"Kakaopulver, schwach entölt",
+0.72,
+"Richtwert, geschätzt"
+],
+[
+"Erdbeere",
+0.5,
+"Richtwert, geschätzt"
+]
+]
 }
 };

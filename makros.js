@@ -658,5 +658,95 @@ window.MAKROS = {
 "z": 0.2,
 "n": 20,
 "book": true
+},
+"avocadobrot-spiegelei": {
+"kcal": 455,
+"p": 18,
+"f": 32,
+"kh": 19,
+"z": 2.4,
+"n": 2,
+"book": true
+},
+"blumenkohleintopf-linsen": {
+"kcal": 760,
+"p": 30,
+"f": 41,
+"kh": 58,
+"z": 9.6,
+"n": 2,
+"book": true
+},
+"suesskartoffel-tex-mex-salat": {
+"kcal": 685,
+"p": 15,
+"f": 31,
+"kh": 83,
+"z": 22.7,
+"n": 2,
+"book": true
+},
+"indisches-kartoffelcurry": {
+"kcal": 420,
+"p": 21,
+"f": 9,
+"kh": 57,
+"z": 14.6,
+"n": 2,
+"book": true
+},
+"linsennudeln-kuerbissauce": {
+"kcal": 495,
+"p": 29,
+"f": 16,
+"kh": 55,
+"z": 12.8,
+"n": 2,
+"book": true
+},
+"ofengemuese-sesam-dip": {
+"kcal": 790,
+"p": 24,
+"f": 39,
+"kh": 78,
+"z": 22.3,
+"n": 2,
+"book": true
+},
+"feldsalat-ofen-zucchini": {
+"kcal": 420,
+"p": 15,
+"f": 32,
+"kh": 16,
+"z": 14.8,
+"n": 2,
+"book": true
+},
+"kuerbissuppe-wuerz-topping": {
+"kcal": 430,
+"p": 14,
+"f": 25,
+"kh": 37,
+"z": 14.4,
+"n": 2,
+"book": true
+},
+"carrot-cake-muffins-skyr": {
+"kcal": 280,
+"p": 7,
+"f": 20,
+"kh": 19,
+"z": 12.8,
+"n": 12,
+"book": true
+},
+"schokocreme-vanille-erdbeeren": {
+"kcal": 350,
+"p": 8,
+"f": 20,
+"kh": 27,
+"z": 23.6,
+"n": 2,
+"book": true
 }
 };
