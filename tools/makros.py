@@ -16,7 +16,7 @@ def f(rx, kcal, p, fat, kh, z, st=100, el=10, dflt=0, pck=None):
 
 ZERO = (0, 0, 0, 0, 0)
 # Reihenfolge wichtig: Spezielles vor Allgemeinem
-f(r'gemahlene vanille|nach belieben|mandelsplitter, leicht', 0, 0, 0, 0, 0)
+f(r'gemahlene vanille|nach belieben|mandelsplitter, leicht|harissa|jalapeño|papierförmchen', 0, 0, 0, 0, 0)
 f(r'zimtzucker|apfelmus|rote grütze|frisches obst', 0, 0, 0, 0, 0)
 f(r'sahnesteif|backpulver|hefe|tabasco|sriracha|espresso|vanilleextrakt|vanilleschote|^vanille|safran|lorbeer|'
   r'zitronenschale|zitronenabrieb|abrieb|instant|brühe-pulver|mineralwasser|spargelwasser|currypaste|currypulver|'
@@ -80,6 +80,8 @@ f(r'semmelwürfel', 270, 8, 2, 55, 3)
 f(r'bulgur', 350, 12, 1.5, 69, 0.5)
 f(r'vollkorn-couscous', 350, 13, 2, 64, 1)
 f(r'couscous', 360, 12.5, 1, 72, 1, dflt=125)
+f(r'vollkornbaguette', 240, 9, 2, 44, 3, st=30)
+f(r'vollkornbrot', 220, 7, 1.5, 40, 3, st=50)
 f(r'baguette \(|weißbrot', 260, 8.5, 1.5, 52, 3, st=15)
 f(r'baguette', 260, 8.5, 1.5, 52, 3, st=250)
 f(r'landbrot', 240, 8, 1.5, 47, 2, st=45)
@@ -164,6 +166,10 @@ f(r'kakaopulver', 360, 20, 21, 11, 1, el=6)
 f(r'getrocknete sauerkirschen', 330, 1.5, 1, 77, 65, el=10)
 f(r'beeren', 40, 1, 0.4, 7, 6)
 f(r'mandeldrink', 13, 0.4, 1.1, 0.1, 0.1)
+f(r'geräucherter lachs|räucherlachs', 180, 20, 11, 0, 0, st=30)
+f(r'\blauch', 30, 2, 0.3, 3.3, 2.2, st=150)
+f(r'rote bete', 45, 1.5, 0.1, 8, 8)
+f(r'balsamico', 90, 0.5, 0, 17, 15, el=15)
 f(r'banane', 95, 1.1, 0.2, 20, 17, st=120)
 f(r'zitronensaft|limettensaft', 25, 0.4, 0.1, 2.5, 2, el=15, dflt=15)
 f(r'zitrone|limette', 35, 0.7, 0.3, 3.2, 2.5, st=50)
@@ -191,13 +197,18 @@ BIG = {'bohneneintopf-mit-feta': 4, 'mediterranes-ofengemuese-kichererbsen-minzj
        'gewuerz-couscous-petersilie-zitrone': 4, 'bruschetta': 4}
 BOOK = {  # Angaben laut Kochbuch pro Portion: kcal, Eiweiß, Fett, KH
     'kakao-bircher-banane': (520, 22, 11, 75), 'apfel-porridge-leinsamen': (370, 21, 13, 35),
-    'vollkorn-pancakes-quark': (480, 23, 15, 60), 'walnuss-hafer-baguette': (100, 3, 3, 14)}
+    'vollkorn-pancakes-quark': (480, 23, 15, 60), 'walnuss-hafer-baguette': (100, 3, 3, 14),
+    'avocadobrot-spiegelei': (455, 18, 32, 19), 'blumenkohleintopf-linsen': (760, 30, 41, 58),
+    'suesskartoffel-tex-mex-salat': (685, 15, 31, 83), 'indisches-kartoffelcurry': (420, 21, 9, 57),
+    'linsennudeln-kuerbissauce': (495, 29, 16, 55), 'ofengemuese-sesam-dip': (790, 24, 39, 78),
+    'feldsalat-ofen-zucchini': (420, 15, 32, 16), 'kuerbissuppe-wuerz-topping': (430, 14, 25, 37),
+    'carrot-cake-muffins-skyr': (280, 7, 20, 19), 'schokocreme-vanille-erdbeeren': (350, 8, 20, 27)}
 HAND = {'walnu': 30, 'spinat': 30, 'rotkohl': 50, 'basilikum': 15}
 UF = {'¼': .25, '½': .5, '¾': .75, '⅓': 1/3, '⅔': 2/3, '⅛': .125}
 UNIT_RX = re.compile(r'^(' + '|'.join(re.escape(u) for u in sorted(UNIT_G, key=len, reverse=True)) + r')(?=\s|$)\s*')
 
 def parse_amt(s):
-    m = re.match(r'^(?:ca\.\s*|je\s+)?(\d+(?:[.,]\d+)?)?([¼½¾⅓⅔⅛])?(?:\s*[–-]\s*(\d+(?:[.,]\d+)?))?(?=\s|$)', s)
+    m = re.match(r'^(?:ca\.\s*|je\s+)?(\d+(?:[.,]\d+)?)?(?:\s?([¼½¾⅓⅔⅛]))?(?:\s*[–-]\s*(\d+(?:[.,]\d+)?))?(?=\s|$)', s)
     if not m or (not m.group(1) and not m.group(2)):
         return None, s
     a = (float(m.group(1).replace(',', '.')) if m.group(1) else 0) + (UF[m.group(2)] if m.group(2) else 0)

@@ -1,6 +1,6 @@
 # Kochbuch
 
-Statische Website mit Rezepten aus dem Trello-Board „Foodporn“, den Reis- & Gemüserezepten von REWE und Rezepten aus Kochbüchern (Rubrik „Frühstück“).
+Statische Website mit Rezepten aus dem Trello-Board „Foodporn“, den Reis- & Gemüserezepten von REWE und Rezepten aus einem Kochbuch (Kapitel Frühstück, Sattmacher, Kleine Gerichte, Süßes & Desserts).
 
 - `index.html`: Seite und Logik; die REWE-Rezepte sind mit eingebetteten Bildern enthalten
 - `rezepte.js`: die Rezepte aus Trello als Daten (Region, Tags, Zutaten, Schritte, Varianten, Notizen, Links, Bildnachweis)

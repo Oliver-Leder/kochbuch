@@ -3033,5 +3033,465 @@ window.REZEPTE_TRELLO = [
   "kind": "recipe",
   "origin": "Buch",
   "source": "Kochbuch, Kapitel „Frühstück“, S. 54"
+ },
+ {
+  "slug": "avocadobrot-spiegelei",
+  "name": "Avocadobrot mit Spiegelei",
+  "region": "Frühstück",
+  "yld": 2,
+  "min": 10,
+  "tags": [
+   "Schnell",
+   "Pfanne",
+   "Gesunde Fettsäuren",
+   "Ballaststoffreich"
+  ],
+  "ing": [
+   "2 Scheiben Vollkornbrot (à ca. 50 g)",
+   "1 Avocado (ca. 200 g)",
+   "Salz, Pfeffer aus der Mühle",
+   "1 EL Rapsöl",
+   "2 Eier (Größe M)",
+   "2 Scheiben geräucherter Lachs (à ca. 30 g)"
+  ],
+  "steps": [
+   "Die Brotscheiben im Toaster anrösten. Die Avocado halbieren und entsteinen, das Fruchtfleisch mit einem Löffel aus der Schale lösen und mit einer Gabel fein zerdrücken. Das Avocadomus mit Salz und Pfeffer würzen und auf die Brote streichen.",
+   "Das Öl in einer Pfanne erhitzen und die Eier darin zu Spiegeleiern braten.",
+   "Die Räucherlachsscheiben auf den Broten verteilen und die Spiegeleier darauf anrichten. Mit Salz und Pfeffer würzen."
+  ],
+  "notes": [
+   "Laut Buch pro Portion ca. 455 kcal, 18 g Eiweiß, 32 g Fett, 19 g Kohlenhydrate.",
+   "Anstelle von geräuchertem Lachs kann man auch heiß geräucherten Stremellachs (naturell, mit Dill oder Pfeffer) mit einer Gabel in Stücke zupfen und auf den Avocadobroten verteilen. Das sorgt für etwas mehr Biss und bringt zusätzlich eine würzige Note.",
+   "Tipp: Dank ihrer gesunden ungesättigten Fettsäuren wirken Räucherlachs und Avocado wie Balsam für Herz und Gefäße. Avocados liefern zudem reichlich B-Vitamine und Lecithin und unterstützen die Gehirnfunktion. Mit ihren Ballaststoffen bringen sie die Verdauung auf Trab und beugen Heißhunger vor. Ein Nachteil ist ihre schlechte Ökobilanz – daher möglichst Früchte kaufen, die aus Europa stammen."
+  ],
+  "kcal": "455 kcal",
+  "img": "img/avocadobrot-spiegelei.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Frühstück“"
+ },
+ {
+  "slug": "blumenkohleintopf-linsen",
+  "name": "Blumenkohleintopf mit Linsen",
+  "region": "Mitteleuropa",
+  "yld": 2,
+  "min": 45,
+  "tags": [
+   "Vegetarisch",
+   "Magnesiumreich"
+  ],
+  "ing": [
+   "250 g Blumenkohl (ohne grüne Blätter gewogen)",
+   "1 Zwiebel",
+   "1 Knoblauchzehe",
+   "1 dünne Stange Lauch",
+   "½ Bio-Zitrone",
+   "¼ Bund Petersilie",
+   "4 EL Olivenöl",
+   "100 g Berglinsen",
+   "2–3 TL Harissapaste",
+   "600 ml Gemüsebrühe",
+   "½ Zimtstange",
+   "50 g Halloumi (Grillkäse)",
+   "4 Scheiben Vollkornbaguette",
+   "Salz, Pfeffer aus der Mühle"
+  ],
+  "steps": [
+   "Den Blumenkohl putzen, waschen und in Röschen teilen. Zwiebel und Knoblauch schälen und fein würfeln. Lauch putzen, waschen und schräg in 1 cm breite Scheiben schneiden. Die Zitrone heiß waschen, abtrocknen, Schale fein abreiben und den Saft auspressen. Petersilie waschen, trocken tupfen und fein hacken.",
+   "Blumenkohl mit Zwiebel und Knoblauch in einem Topf in 2 EL Öl bei mittlerer Hitze 2 bis 3 Minuten andünsten. Die Linsen in einem Sieb abbrausen, zusammen mit der Harissapaste in den Topf geben und kurz mitdünsten. Brühe dazugießen und die Zimtstange hinzufügen. Den Eintopf aufkochen und offen bei mittlerer Hitze 20 bis 25 Minuten garen. Etwa 10 Minuten vor Garzeitende den Lauch dazugeben.",
+   "Den Halloumi grob raspeln. Den Backofengrill einschalten, ein Backblech mit Backpapier belegen. Baguettescheiben auf dem Blech mit übrigem Öl (2 EL) beträufeln und mit Halloumi bestreuen. Unter dem Grill auf der mittleren Schiene etwa 3 Minuten gratinieren.",
+   "Den Eintopf mit Salz, Pfeffer und Zitronensaft abschmecken und auf tiefe Teller oder Schalen verteilen. Mit Petersilie und Zitronenschale bestreuen und das Halloumi-Baguette dazu reichen."
+  ],
+  "notes": [
+   "Laut Buch pro Portion ca. 760 kcal, 30 g Eiweiß, 41 g Fett, 58 g Kohlenhydrate.",
+   "Tipp: Linsen trumpfen mit einem hohen Eiweiß- und Ballaststoffanteil auf, weshalb sie – bei wenig Kalorien – gut sättigen und die Verdauung in Schwung halten. Auch in Sachen Langlebigkeit können die kleinen Hülsenfrüchte glänzen: Sie enthalten reichlich Spermidin, ein Polyamin, das das körpereigene Recyclingprogramm der Zellen (Autophagie) aktiviert und so die Zellgesundheit erhält."
+  ],
+  "kcal": "760 kcal",
+  "img": "img/blumenkohleintopf-linsen.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch (S. 65)"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Sattmacher“, S. 64"
+ },
+ {
+  "slug": "suesskartoffel-tex-mex-salat",
+  "name": "Süßkartoffel mit Tex-Mex-Salat",
+  "region": "Mexikanisch",
+  "yld": 2,
+  "min": 65,
+  "tags": [
+   "Ofengericht",
+   "Vegetarisch",
+   "Glutenfrei",
+   "Gesunde Fettsäuren",
+   "Ballaststoffreich"
+  ],
+  "ing": [
+   "1 große Süßkartoffel (ca. 500 g)",
+   "2 EL Olivenöl",
+   "Salz",
+   "1 Avocado",
+   "1 Knoblauchzehe",
+   "½ TL Korianderkörner",
+   "2 EL Zitronensaft",
+   "Pfeffer aus der Mühle",
+   "1 rote Paprikaschote",
+   "1 kleine Dose Mais (140 g Abtropfgewicht)",
+   "1 kleine Dose Kidneybohnen (125 g Abtropfgewicht)",
+   "2 Frühlingszwiebeln",
+   "4 Stiele Koriandergrün",
+   "1 EL Ahornsirup",
+   "50 g Joghurt (3,5 % Fett)"
+  ],
+  "steps": [
+   "Backofen auf 220 °C vorheizen, ein Backblech mit Backpapier belegen. Süßkartoffel waschen, längs halbieren, die Schnittflächen rautenförmig einschneiden. Die Kartoffelhälften mit den Schnittflächen nach oben auf das Blech legen, mit 1 EL Öl bestreichen, mit etwas Salz bestreuen und im Ofen auf der mittleren Schiene 35 bis 40 Minuten backen.",
+   "Die Avocado halbieren und entsteinen, das Fruchtfleisch aus den Schalen und mit einer Gabel fein zerdrücken. Knoblauch schälen und dazupressen. Die Korianderkörner im Mörser zerstoßen und mit 1 EL Zitronensaft unter das Avocadomus mischen, salzen und pfeffern.",
+   "Paprika längs halbieren, putzen, waschen und in feine Würfel schneiden. Mais und Kidneybohnen in ein Sieb abgießen, abbrausen und abtropfen lassen. Die Frühlingszwiebeln putzen, waschen und in feine Ringe schneiden. Koriandergrün waschen, trocken schütteln, die Blätter abzupfen und hacken. Paprika, Mais, Kidneybohnen, Frühlingszwiebeln, Koriandergrün, Ahornsirup, Joghurt, restlichen Zitronensaft (1 EL) und übriges Öl (1 EL) in einer Schüssel mischen. Mit Salz und Pfeffer würzen.",
+   "Süßkartoffelhälften mit dem Avocado-Dip und dem Tex-Mex-Salat auf Tellern anrichten."
+  ],
+  "notes": [
+   "Zubereitung 25 Minuten, Backen 40 Minuten.",
+   "Laut Buch pro Portion ca. 685 kcal, 15 g Eiweiß, 31 g Fett, 83 g Kohlenhydrate.",
+   "Tipp: Ihre leuchtende Farbe zeigt es an: Süßkartoffeln enthalten reichlich Betacarotin und sind deshalb gut für Augen, Gelenke und ein fittes Immunsystem. Punkten können die Superknollen zudem mit dem Ballaststoff Inulin. Dieser zählt zu den sogenannten Präbiotika und dient den guten Darmbakterien als „Futter“. Viel Inulin steckt auch in Chicorée, Schwarzwurzeln und Zwiebelgewächsen."
+  ],
+  "kcal": "685 kcal",
+  "img": "img/suesskartoffel-tex-mex-salat.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Sattmacher“"
+ },
+ {
+  "slug": "indisches-kartoffelcurry",
+  "name": "Indisches Kartoffelcurry",
+  "region": "Indisch",
+  "yld": 2,
+  "min": 45,
+  "tags": [
+   "Vegetarisch",
+   "Glutenfrei",
+   "Proteinreich",
+   "Entzündungshemmend"
+  ],
+  "ing": [
+   "1 Zwiebel",
+   "2 Knoblauchzehen",
+   "30 g Ingwer",
+   "1 rote Chilischote",
+   "350 g Kartoffeln",
+   "1 EL Rapsöl",
+   "100 g rote Linsen",
+   "1 EL Garam Masala",
+   "400 g stückige Tomaten (aus Dose oder Tetrapak)",
+   "300 ml Gemüsebrühe",
+   "4 Stiele Koriandergrün",
+   "100 g Joghurt (3,5 % Fett)",
+   "Salz, Pfeffer aus der Mühle",
+   "# Nach Belieben",
+   "ein paar Jalapeño-Ringe (aus dem Glas)"
+  ],
+  "steps": [
+   "Zwiebel, Knoblauch und Ingwer schälen. Alles in feine Würfel schneiden. Die Chilischote waschen und halbieren, von Kernen und weißen Trennwänden befreien und ebenfalls fein würfeln. Kartoffeln schälen und in etwa 1 cm große Würfel schneiden.",
+   "Das Öl in einem Topf erhitzen und die vorbereiteten Zutaten zusammen mit den Linsen darin etwa 2 Minuten anbraten. Garam Masala dazugeben, stückige Tomaten und Brühe hinzufügen. Alles kurz aufkochen und das Curry danach zugedeckt bei schwacher bis mittlerer Hitze 15 bis 20 Minuten garen.",
+   "Koriandergrün waschen, trocken schütteln, die Blätter abzupfen und nach Belieben hacken. Die Hälfte des Joghurts unter das Curry rühren und dieses mit Salz und Pfeffer abschmecken. Das Curry auf Schalen verteilen, mit dem restlichen Joghurt (50 g), dem Koriander und nach Belieben ein paar Jalapeño-Ringen (aus dem Glas) garnieren."
+  ],
+  "notes": [
+   "Zubereitung 25 Minuten, Garen 20 Minuten.",
+   "Laut Buch pro Portion ca. 420 kcal, 21 g Eiweiß, 9 g Fett, 57 g Kohlenhydrate.",
+   "Tipp: Zwiebel, Knoblauch und Ingwer sind ein echtes Spitzentrio in Sachen Gesundheit und gelten fast schon als „Alltagsmedizin“ für ein langes, gesundes Leben. Alle drei sind mit ihren Antioxidantien top, was den Zellschutz und die entzündungshemmende Wirkung betrifft. Außerdem haben sie einen entgiftenden Effekt und stärken die körpereigenen Abwehrkräfte."
+  ],
+  "kcal": "420 kcal",
+  "img": "img/indisches-kartoffelcurry.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Sattmacher“"
+ },
+ {
+  "slug": "linsennudeln-kuerbissauce",
+  "name": "Linsennudeln mit Kürbissauce",
+  "region": "Mediterran",
+  "yld": 2,
+  "min": 45,
+  "tags": [
+   "Ofengericht",
+   "Vegetarisch",
+   "Glutenfrei",
+   "Entzündungshemmend",
+   "Reich an Betacarotin"
+  ],
+  "ing": [
+   "300 g Hokkaidokürbis",
+   "100 g Cocktailtomaten",
+   "1 Zwiebel",
+   "100 g Schafskäse (z. B. Feta) light",
+   "2 EL Olivenöl",
+   "Salz, Pfeffer aus der Mühle",
+   "2 TL getr. Thymian",
+   "120 g Rote-Linsen-Nudeln",
+   "12 Salbeiblätter"
+  ],
+  "steps": [
+   "Den Backofen auf 180 °C vorheizen. Den Kürbis waschen, entkernen und etwa grobe Würfel schneiden. Tomaten waschen und halbieren. Die Zwiebel schälen und in Spalten schneiden. Den Schafskäse mittig in eine ofenfeste Form legen. Das vorbereitete Gemüse um den Käse herum verteilen. Alles mit 1 EL Öl beträufeln, mit Salz, Pfeffer und Thymian würzen und im Ofen auf der mittleren Schiene etwa 30 Minuten backen.",
+   "Linsennudeln nach Packungsanweisung in kochendem Salzwasser bissfest garen. In ein Sieb abgießen und dabei das Kochwasser auffangen. Die Salbeiblätter waschen und trocken tupfen. Das restliche Öl (1 EL) in einer Pfanne erhitzen und die Salbeiblätter darin knusprig braten. Salzen und aus der Pfanne nehmen.",
+   "Gemüse-Feta-Mischung aus dem Ofen nehmen, etwa 6 Tomatenhälften herausnehmen und beiseitestellen. Den Rest zusammen mit 150 ml Nudelkochwasser im Standmixer oder in einem hohen Rührbecher mit dem Stabmixer cremig pürieren.",
+   "Nudeln und Kürbismischung in der Pfanne mischen und die Pasta mit Salz und Pfeffer abschmecken. Auf Teller verteilen und mit Salbeiblättern und Tomatenhälften garnieren."
+  ],
+  "notes": [
+   "Zubereitung 15 Minuten, Backen 30 Minuten.",
+   "Laut Buch pro Portion ca. 495 kcal, 29 g Eiweiß, 16 g Fett, 55 g Kohlenhydrate.",
+   "Tipp: Für Pasta-Fans, die Kohlenhydrate sparen wollen, sind Nudeln aus Hülsenfrüchten eine prima Alternative. Anders als herkömmliche Pasta aus Getreide liefern Nudeln aus Linsen, Kichererbsen und Co. weniger schnelle „Carbs“ und halten daher den Blutzuckerspiegel in Balance. Auch gut: Die Nudeln liefern fast so viel pflanzliches Eiweiß wie ihr jeweiliges Ausgangsprodukt."
+  ],
+  "kcal": "495 kcal",
+  "img": "img/linsennudeln-kuerbissauce.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch (S. 71)"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Sattmacher“, S. 70"
+ },
+ {
+  "slug": "ofengemuese-sesam-dip",
+  "name": "Ofengemüse mit Sesam-Dip",
+  "region": "Orientalisch",
+  "yld": 2,
+  "min": 60,
+  "tags": [
+   "Ofengericht",
+   "Vegetarisch",
+   "Glutenfrei",
+   "Antientzündlich"
+  ],
+  "ing": [
+   "# Sesam-Dip",
+   "4 EL Tahin (Sesampaste)",
+   "2 EL Wasser",
+   "2 EL Zitronensaft",
+   "200 g Joghurt (3,5 % Fett)",
+   "gemahlener Kreuzkümmel",
+   "Salz, Pfeffer aus der Mühle",
+   "# Ofengemüse",
+   "1 rote Zwiebel",
+   "2 Knoblauchzehen",
+   "1 große Süßkartoffel",
+   "je 1 rote und gelbe Paprikaschote",
+   "4 Frühlingszwiebeln",
+   "100 g braune Champignons",
+   "2 EL Olivenöl",
+   "2 EL Zatar (arab. Gewürzmischung)",
+   "je 2 Zweige Rosmarin und Thymian",
+   "100 g Cocktailtomaten"
+  ],
+  "steps": [
+   "Für den Dip Tahin, 2 EL Wasser und den Zitronensaft glatt rühren und den Joghurt unterrühren. Mit Kreuzkümmel, Salz und Pfeffer abschmecken und beiseitestellen.",
+   "Für das Gemüse den Backofen auf 200 °C (Umluft) vorheizen und ein Backblech mit Backpapier belegen. Zwiebel und Knoblauch schälen, die Zwiebel je nach Größe vierteln oder achteln, den Knoblauch grob zerkleinern. Die Süßkartoffel putzen, schälen und in 1 bis 2 cm breite Spalten schneiden. Die Paprikaschoten längs halbieren, putzen, waschen und in Spalten schneiden. Die Frühlingszwiebeln putzen, waschen und in etwa 10 cm lange Stücke schneiden. Die Pilze putzen und, falls nötig, trocken abreiben.",
+   "Das Gemüse und die Pilze in einer Schüssel mit Öl, Salz, Pfeffer und Zatar mischen, dann auf dem Backblech gleichmäßig verteilen. Die Kräuter waschen, trocken tupfen und darauflegen. Das Gemüse im Ofen im oberen Drittel etwa 15 Minuten garen.",
+   "In der Zwischenzeit die Tomaten waschen und nach 15 Minuten Garzeit mit auf das Blech legen. Alles im Ofen weitere 10 Minuten garen. Das Gemüse herausnehmen, auf Teller verteilen und mit dem Dip servieren."
+  ],
+  "notes": [
+   "Zubereitung 35 Minuten, Garen 25 Minuten.",
+   "Laut Buch pro Portion ca. 790 kcal, 24 g Eiweiß, 39 g Fett, 78 g Kohlenhydrate.",
+   "Tipp: Eat the Rainbow – diese Devise lässt sich mit Rezepten wie diesem Ofengemüse ganz leicht im Alltag umsetzen. Mittlerweile empfiehlt die Ernährungswissenschaft, mindestens 30 verschiedene Pflanzen pro Woche zu essen, um von möglichst vielen Nährstoffen zu profitieren. Dazu gehören nicht nur Gemüse und Obst, sondern auch Hülsenfrüchte, Vollkornprodukte, Nüsse, Samen und Kräuter."
+  ],
+  "kcal": "790 kcal",
+  "img": "img/ofengemuese-sesam-dip.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch (S. 75)"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Sattmacher“, S. 74"
+ },
+ {
+  "slug": "feldsalat-ofen-zucchini",
+  "name": "Feldsalat auf Ofen-Zucchini",
+  "region": "Mitteleuropa",
+  "yld": 2,
+  "min": 30,
+  "tags": [
+   "Ofengericht",
+   "Vegetarisch",
+   "Glutenfrei",
+   "Low Carb",
+   "Vitaminreich"
+  ],
+  "ing": [
+   "50 g Parmesan (am Stück)",
+   "1 Zucchini (ca. 250 g)",
+   "1 TL Olivenöl",
+   "Salz, Pfeffer aus der Mühle",
+   "50 g Feldsalat",
+   "100 g vorgegarte Rote Bete (vakuumverpackt)",
+   "100 g Möhre",
+   "1 Frühlingszwiebel",
+   "2 EL Aceto balsamico",
+   "3 EL Haselnussöl (ersatzweise Kürbiskernöl)",
+   "1 TL Honig",
+   "1 TL Dijonsenf",
+   "2 EL Haselnusskerne"
+  ],
+  "steps": [
+   "Den Backofen auf 200 °C Umluft vorheizen und ein Backblech mit Backpapier belegen. Den Parmesan fein reiben. Zucchini waschen, putzen und in dickere Scheiben schneiden. Scheiben zu zwei Rechtecken auf dem Blech auslegen, dabei sollten sie sich leicht überlappen. Die Zucchini mit Öl bestreichen, salzen, pfeffern und mit Parmesan bestreuen. Im Ofen auf mittlerer Schiene etwa 25 Minuten backen, bis der Käse geschmolzen und goldbraun ist.",
+   "Den Salat verlesen, putzen, waschen und trocken schleudern. Rote Bete etwa 1 cm groß würfeln. Die Möhre putzen, schälen und grob raspeln. Die Frühlingszwiebel putzen, waschen und in feine Ringe schneiden.",
+   "Essig, Öl, Honig, Senf, Salz und Pfeffer in einer Schüssel verquirlen. Feldsalat, Rote Bete, Möhre und Frühlingszwiebel unterheben. Die Haselnüsse grob hacken und in einer Pfanne ohne Fett anrösten.",
+   "Die Zucchinirechtecke aus dem Ofen nehmen und auf Teller verteilen. Den Salat so darauf anrichten, dass die Zucchini nur teilweise bedeckt sind. Den Salat vor dem Servieren mit den Haselnüssen bestreuen."
+  ],
+  "notes": [
+   "Laut Buch pro Portion ca. 420 kcal, 15 g Eiweiß, 32 g Fett, 16 g Kohlenhydrate.",
+   "Tipp: Parmesan schmeckt nicht nur gut – weil er zu den proteinreichsten Lebensmitteln überhaupt gehört, könnte man ihn fast schon als natürliches Nahrungsergänzungsmittel bezeichnen. Spitzenwerte erreicht der italienische Hartkäse nämlich auch beim Kalziumgehalt. Also möglichst oft in der Küche verwenden: Knochen und Muskeln sagen Danke."
+  ],
+  "kcal": "420 kcal",
+  "img": "img/feldsalat-ofen-zucchini.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch (S. 95)"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Kleine Gerichte“, S. 94"
+ },
+ {
+  "slug": "kuerbissuppe-wuerz-topping",
+  "name": "Kürbissuppe mit Würz-Topping",
+  "region": "Mitteleuropa",
+  "yld": 2,
+  "min": 25,
+  "tags": [
+   "Vegetarisch",
+   "Glutenfrei",
+   "Entzündungshemmend"
+  ],
+  "ing": [
+   "250 g Hokkaidokürbis",
+   "1 kleine Zwiebel",
+   "1 Knoblauchzehe",
+   "1 kleine rote Chilischote",
+   "2 EL Rapsöl",
+   "1 EL Tomatenmark",
+   "200 g stückige Tomaten (aus Dose oder Tetrapak)",
+   "150 ml Gemüsebrühe",
+   "1 kleine Dose Kichererbsen (ca. 130 g Abtropfgewicht)",
+   "30 g Walnusskerne",
+   "6 Stiele glatte Petersilie",
+   "Salz",
+   "¼ TL gemahlener Kreuzkümmel",
+   "1–2 TL Garam Masala",
+   "1–2 TL Currypulver",
+   "Pfeffer aus der Mühle",
+   "50 g Joghurt (3,5 % Fett)"
+  ],
+  "steps": [
+   "Kürbis waschen, entkernen und in grobe Würfel schneiden. Zwiebel und Knoblauch schälen und ebenfalls würfeln. Die Chilischote waschen, putzen und in Stücke schneiden. Kürbis, Zwiebel, Knoblauch und Chili in einem Topf in 1 EL Öl etwa 2 Minuten anbraten. Das Tomatenmark dazugeben und kurz mitrösten. Stückige Tomaten und Brühe angießen, aufkochen und die Suppe zugedeckt bei schwacher Hitze etwa 15 Minuten köcheln lassen.",
+   "Inzwischen die Kichererbsen in einem Sieb abbrausen, abtropfen lassen und gründlich mit Küchenpapier abtrocknen. Die Walnüsse grob hacken und in einer Pfanne ohne Fett anrösten. Die Petersilie waschen und trocken schütteln, die Blätter abzupfen und fein hacken.",
+   "Das übrige Öl (1 EL) in der Pfanne erhitzen und die Kichererbsen darin unter Rühren bei starker Hitze knusprig braten. Kichererbsen, Walnüsse und Petersilie mischen und mit Salz und Kreuzkümmel würzen.",
+   "Die Suppe mit dem Stabmixer pürieren und mit Garam Masala, Curry, Salz und Pfeffer abschmecken. Die Suppe auf zwei Schalen oder tiefe Teller verteilen und mit jeweils 1 Klecks Joghurt und dem Kichererbsen-Walnuss-Mix garnieren."
+  ],
+  "notes": [
+   "Laut Buch pro Portion ca. 430 kcal, 14 g Eiweiß, 25 g Fett, 37 g Kohlenhydrate.",
+   "Tipp: Mit dieser Suppe zahlt man gleich mehrfach auf das Gesundheitskonto ein: Hokkaidokürbisse stecken voller Antioxidantien und Ballaststoffe und fördern mit ihrem hohen Kaliumgehalt die Herzgesundheit. Und das Topping ist nicht nur ein geschmackliches Extra, sondern kann dank der exotischen Gewürze Magen und Darm entlasten und den Stoffwechsel anregen."
+  ],
+  "kcal": "430 kcal",
+  "img": "img/kuerbissuppe-wuerz-topping.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch (S. 99)"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Kleine Gerichte“, S. 98"
+ },
+ {
+  "slug": "carrot-cake-muffins-skyr",
+  "name": "Carrot-Cake-Muffins mit Skyr",
+  "region": "Backen & Süßes",
+  "yld": 12,
+  "yunit": "Stück",
+  "min": 45,
+  "tags": [
+   "Vegetarisch",
+   "Ballaststoffreich",
+   "Gesunde Fette"
+  ],
+  "ing": [
+   "12 Papierförmchen für die Muffinform",
+   "2 Eier (Größe M)",
+   "100 g Rohrohrzucker",
+   "125 ml Sonnenblumenöl",
+   "200 g Joghurt (3,5 % Fett)",
+   "150 g gemahlene Haselnüsse",
+   "100 g Dinkelvollkornmehl",
+   "2 TL Weinsteinbackpulver",
+   "2 TL Zimtpulver",
+   "100 g Möhre",
+   "250 g Skyr",
+   "30 g flüssiger Honig"
+  ],
+  "steps": [
+   "Den Backofen auf 180 °C vorheizen und die Mulden der Muffinform mit Papierförmchen auslegen.",
+   "Eier, Zucker, Öl und Joghurt in einer Schüssel mit dem Schneebesen verquirlen. Nüsse, Mehl, Backpulver und 1 TL Zimt in einer zweiten Schüssel mischen. Die Möhre putzen, schälen und auf der Gemüsereibe fein raspeln. Die Nussmischung unter die Joghurtmischung rühren und zuletzt die Möhrenraspel unterheben.",
+   "Den Teig auf die Muffinförmchen verteilen. Die Muffins im Ofen auf der mittleren Schiene etwa 25 Minuten backen. Herausnehmen und in der Form kurz abkühlen lassen. Dann die Muffins aus der Form nehmen und auf einem Kuchengitter vollständig auskühlen lassen.",
+   "Skyr, Honig und restlichen Zimt (1 TL) gut verrühren. Den Skyr-Mix mithilfe eines Löffels oder mit dem Spritzbeutel (Lochtülle) als kleine Häubchen auf die Muffins setzen. Zum Servieren nach Belieben mit Zimt bestäuben."
+  ],
+  "notes": [
+   "Zubereitung 20 Minuten, Backen 25 Minuten.",
+   "Laut Buch pro Stück ca. 280 kcal, 7 g Eiweiß, 20 g Fett, 19 g Kohlenhydrate.",
+   "Tipp: Natürlich sind diese Muffins eine Süßigkeit, aber dank Öl und Nüssen enthalten sie deutlich mehr ungesättigte als gesättigte Fettsäuren. Möhren, Vollkornmehl und Haselnüsse liefern auch mehr Ballaststoffe als Kuchen aus Weißmehl. Und der proteinreiche Skyr hilft, den Blutzuckerspiegel im Zaum zu halten. Fazit: Ab und an, dafür aber bewusst ist Naschen hier gerne erlaubt!"
+  ],
+  "img": "img/carrot-cake-muffins-skyr.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch (S. 103)"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Süßes & Desserts“, S. 102"
+ },
+ {
+  "slug": "schokocreme-vanille-erdbeeren",
+  "name": "Schokocreme mit Vanille-Erdbeeren",
+  "region": "Dessert",
+  "yld": 2,
+  "min": 50,
+  "tags": [
+   "Vegan",
+   "Glutenfrei",
+   "Zellschützend"
+  ],
+  "ing": [
+   "2 EL geschälte Mandeln",
+   "1 reife Avocado",
+   "1 ½ EL Rohrohrzucker",
+   "2 EL Kakaopulver (schwach entölt)",
+   "75 ml ungesüßter Mandeldrink",
+   "20 g Zartbitterschokolade (mind. 70 % Kakaoanteil)",
+   "250 g Erdbeeren",
+   "½ TL gemahlene Vanille"
+  ],
+  "steps": [
+   "Die Mandeln hacken und in einer kleinen Pfanne ohne Fett kurz anrösten. Herausnehmen und auf einem Teller abkühlen lassen.",
+   "Die Avocado halbieren und den Stein entfernen, das Fruchtfleisch aus den Schalen lösen und grob würfeln. Mit Zucker, Kakao und 1 EL gehackten Mandeln in einen hohen Rührbecher geben. Den Mandeldrink dazugießen und alles mit dem Stabmixer sehr fein pürieren.",
+   "Die Schokolade fein hacken und unter die Creme rühren. Die Schokocreme auf Dessertgläser oder -schalen verteilen und mindestens 30 Minuten kühl stellen.",
+   "Inzwischen die Erdbeeren putzen, waschen und je nach Größe halbieren und vierteln. Vorsichtig mit der Vanille mischen und ziehen lassen. Zum Servieren die Vanilleerdbeeren auf der Schokocreme anrichten und mit den restlichen Mandeln bestreuen."
+  ],
+  "notes": [
+   "Zubereitung 20 Minuten, Kühlen 30 Minuten.",
+   "Laut Buch pro Portion ca. 350 kcal, 8 g Eiweiß, 20 g Fett, 27 g Kohlenhydrate.",
+   "Tipp: Bei dunklen Varianten mit einem Kakaoanteil von mindestens 70 Prozent wird aus Schokolade ein echtes Superfood, das den Alterungsprozess verlangsamen kann. Die im Kakao enthaltenen Flavanole schützen Zellen und Gefäße und reduzieren das Risiko für Herz-Kreislauf-Erkrankungen. Mehr als 30 Gramm pro Tag sollten es allerdings nicht sein."
+  ],
+  "kcal": "350 kcal",
+  "img": "img/schokocreme-vanille-erdbeeren.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch (S. 105)"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Süßes & Desserts“, S. 104"
  }
 ];
