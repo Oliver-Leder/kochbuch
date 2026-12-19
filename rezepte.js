@@ -3144,7 +3144,8 @@ window.REZEPTE_TRELLO = [
   },
   "kind": "recipe",
   "origin": "Buch",
-  "source": "Kochbuch, Kapitel „Frühstück“"
+  "source": "Kochbuch, Kapitel „Frühstück“",
+  "added": "2026-12-19"
  },
  {
   "slug": "blumenkohleintopf-linsen",
@@ -3189,7 +3190,8 @@ window.REZEPTE_TRELLO = [
   },
   "kind": "recipe",
   "origin": "Buch",
-  "source": "Kochbuch, Kapitel „Sattmacher“, S. 64"
+  "source": "Kochbuch, Kapitel „Sattmacher“, S. 64",
+  "added": "2026-12-19"
  },
  {
   "slug": "suesskartoffel-tex-mex-salat",
@@ -3239,7 +3241,8 @@ window.REZEPTE_TRELLO = [
   },
   "kind": "recipe",
   "origin": "Buch",
-  "source": "Kochbuch, Kapitel „Sattmacher“"
+  "source": "Kochbuch, Kapitel „Sattmacher“",
+  "added": "2026-12-19"
  },
  {
   "slug": "indisches-kartoffelcurry",
@@ -3287,7 +3290,8 @@ window.REZEPTE_TRELLO = [
   },
   "kind": "recipe",
   "origin": "Buch",
-  "source": "Kochbuch, Kapitel „Sattmacher“"
+  "source": "Kochbuch, Kapitel „Sattmacher“",
+  "added": "2026-12-19"
  },
  {
   "slug": "linsennudeln-kuerbissauce",
@@ -3331,7 +3335,8 @@ window.REZEPTE_TRELLO = [
   },
   "kind": "recipe",
   "origin": "Buch",
-  "source": "Kochbuch, Kapitel „Sattmacher“, S. 70"
+  "source": "Kochbuch, Kapitel „Sattmacher“, S. 70",
+  "added": "2026-12-19"
  },
  {
   "slug": "ofengemuese-sesam-dip",
@@ -3383,7 +3388,8 @@ window.REZEPTE_TRELLO = [
   },
   "kind": "recipe",
   "origin": "Buch",
-  "source": "Kochbuch, Kapitel „Sattmacher“, S. 74"
+  "source": "Kochbuch, Kapitel „Sattmacher“, S. 74",
+  "added": "2026-12-19"
  },
  {
   "slug": "feldsalat-ofen-zucchini",
@@ -3430,7 +3436,8 @@ window.REZEPTE_TRELLO = [
   },
   "kind": "recipe",
   "origin": "Buch",
-  "source": "Kochbuch, Kapitel „Kleine Gerichte“, S. 94"
+  "source": "Kochbuch, Kapitel „Kleine Gerichte“, S. 94",
+  "added": "2026-12-19"
  },
  {
   "slug": "kuerbissuppe-wuerz-topping",
@@ -3479,7 +3486,8 @@ window.REZEPTE_TRELLO = [
   },
   "kind": "recipe",
   "origin": "Buch",
-  "source": "Kochbuch, Kapitel „Kleine Gerichte“, S. 98"
+  "source": "Kochbuch, Kapitel „Kleine Gerichte“, S. 98",
+  "added": "2026-12-19"
  },
  {
   "slug": "carrot-cake-muffins-skyr",
@@ -3524,7 +3532,8 @@ window.REZEPTE_TRELLO = [
   },
   "kind": "recipe",
   "origin": "Buch",
-  "source": "Kochbuch, Kapitel „Süßes & Desserts“, S. 102"
+  "source": "Kochbuch, Kapitel „Süßes & Desserts“, S. 102",
+  "added": "2026-12-19"
  },
  {
   "slug": "schokocreme-vanille-erdbeeren",
@@ -3565,6 +3574,7 @@ window.REZEPTE_TRELLO = [
   },
   "kind": "recipe",
   "origin": "Buch",
-  "source": "Kochbuch, Kapitel „Süßes & Desserts“, S. 104"
+  "source": "Kochbuch, Kapitel „Süßes & Desserts“, S. 104",
+  "added": "2026-12-19"
  }
 ];
