@@ -63,6 +63,14 @@ h1{font-size:clamp(30px,5.2vw,46px);margin:8px 0 10px}
 .card p{margin:0;font-size:13.5px;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .meta{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--ink2);margin-top:auto;padding-top:8px}
 .meta b{font-weight:600;color:var(--ink)}
+.card .qty{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink2);margin-top:auto;padding-top:8px}
+.card .qty button{width:26px;height:26px;border-radius:7px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px;cursor:pointer;line-height:1}
+.card .qty button:hover{border-color:var(--accent);color:var(--accent)}
+.card .qty input{width:3.6em;height:26px;border:1px solid var(--line);border-radius:7px;background:var(--card);text-align:center;font:inherit;font-weight:700;color:var(--ink)}
+.card .qty input:focus{outline:none;border-color:var(--accent)}
+.card ul.cing{list-style:none;margin:0;padding:0;font-size:12.5px;color:var(--ink2);columns:2;column-gap:12px}
+.card ul.cing li{break-inside:avoid;padding:1px 0}
+.card ul.cing b{color:var(--ink);font-weight:600}
 .stars{color:var(--accent2)}
 .empty{padding:70px 0;text-align:center;color:var(--ink2)}
 
@@ -295,6 +303,15 @@ function render(){
         <div class="grid">${l.map(card).join('')}</div></section>`).join('');
   } else grid.innerHTML = list.map(card).join('');
 }
+/* ---- Mengen-Eingabe (Rezepte mit ystep, z. B. Liter) ---- */
+const AMT = JSON.parse(localStorage.getItem('kochbuch-mengen') || '{}');
+const amtOf = r => AMT[r.slug] || r.yld;
+const fmtQ = v => String(v).replace('.', ',');
+const clampQ = (r, v) => Math.round(Math.min(r.ymax || 20, Math.max(r.ystep, v)) * 1000) / 1000;
+const parseQ = s => parseFloat(String(s).replace(',', '.'));
+function setAmt(r, v){ AMT[r.slug] = v; localStorage.setItem('kochbuch-mengen', JSON.stringify(AMT)); }
+const cardIng = r => (r.ing||[]).filter(l => !isHd(l)).map(l => ing(l, amtOf(r) / r.yld))
+  .map(p => `<li>${p.amt ? `<b>${esc(p.amt)}</b> ` : ''}${esc(p.rest.replace(/\s*\(.*\)$/, ''))}</li>`).join('');
 function card(r){ return `
     <article class="card${r.kind==='note' ? ' note' : ''}" data-slug="${r.slug}">
       <div class="ph">
@@ -306,8 +323,15 @@ function card(r){ return `
         <span class="regtag">${esc(regionsOf(r).join(' · '))}</span>
         <h3>${esc(r.name)}</h3>
         ${r.desc ? `<p>${esc(r.desc)}</p>` : (r.kind==='note' && r.notes ? `<p>${esc(r.notes[0])}</p>` : '')}
+        ${r.ystep ? `<div class="qty">
+          <button data-d="-1" title="weniger">−</button>
+          <input type="text" inputmode="decimal" value="${fmtQ(amtOf(r))}" aria-label="Menge in ${esc(r.yunit)}">
+          <button data-d="1" title="mehr">+</button>
+          <span>${esc(r.yunit)}</span>
+        </div>
+        <ul class="cing">${cardIng(r)}</ul>` : ''}
         <div class="meta">
-          ${r.yld ? `<span><b>${r.yld}</b> ${esc(r.yunit || 'Portionen')}</span>` : ''}
+          ${r.yld && !r.ystep ? `<span><b>${r.yld}</b> ${esc(r.yunit || 'Portionen')}</span>` : ''}
           ${r.kcal ? `<span><b>${String(r.kcal).replace(' kcal','')}</b> kcal</span>` : ''}
           ${r.rat ? `<span class="stars" title="${r.rat} von 5 bei ${r.ratn} Bewertungen">${stars(r.rat)}</span>` : ''}
         </div>
@@ -322,7 +346,7 @@ function card(r){ return `
 let cur = null, portions = 4;
 function openR(slug, push){
   const r = R.find(x => x.slug === slug); if (!r) return;
-  cur = r; portions = r.yld || 0;
+  cur = r; portions = r.ystep ? amtOf(r) : (r.yld || 0);
   document.getElementById('ov').classList.add('open');
   document.body.style.overflow = 'hidden';
   paint();
@@ -332,6 +356,7 @@ function openR(slug, push){
 function closeR(push){
   document.getElementById('ov').classList.remove('open');
   document.body.style.overflow = '';
+  if (cur && cur.ystep) render();                  // Menge aus der Detailansicht auf die Kachel übernehmen
   cur = null;
   if (push !== false) history.pushState({}, '', location.pathname + location.search);
 }
@@ -415,10 +440,10 @@ function paint(){
     // Freie Mengeneingabe (z. B. Liter): Feld bleibt beim Tippen erhalten, nur die Zutaten werden neu berechnet
     const st = r.ystep, mx = r.ymax || 20, inp = document.getElementById('pnum');
     // cur-Prüfung: beim Wechsel des Rezepts feuert das entfernte Feld noch change
-    const set = v => { if (cur !== r) return; portions = Math.round(Math.min(mx, Math.max(st, v)) * 1000) / 1000; inp.value = String(portions).replace('.', ','); paintIng(); };
+    const set = v => { if (cur !== r) return; portions = clampQ(r, v); setAmt(r, portions); inp.value = String(portions).replace('.', ','); paintIng(); };
     document.getElementById('minus').onclick = () => set(Math.round((portions - st) / st) * st);
     document.getElementById('plus').onclick = () => set(Math.round((portions + st) / st) * st);
-    inp.oninput = () => { if (cur !== r) return; const v = parseFloat(inp.value.replace(',', '.')); if (v > 0 && v <= mx) { portions = v; paintIng(); } };
+    inp.oninput = () => { if (cur !== r) return; const v = parseFloat(inp.value.replace(',', '.')); if (v > 0 && v <= mx) { portions = v; setAmt(r, v); paintIng(); } };
     inp.onchange = () => { const v = parseFloat(inp.value.replace(',', '.')); set(v > 0 ? v : r.yld); };
   } else if (r.yld && r.kind !== 'note'){
     document.getElementById('minus').onclick = () => { if (portions > 1) { portions--; paint(); } };
@@ -458,8 +483,32 @@ gb.onclick = () => { grouped = !grouped; localStorage.setItem('kochbuch-grouped'
 document.getElementById('q').oninput = e => { query = e.target.value; render(); };
 document.getElementById('grid').onclick = e => {
   if (e.target.closest('.src')) return;          // Link zum Original nicht abfangen
-  const c = e.target.closest('.card'); if (c) openR(c.dataset.slug);
+  const c = e.target.closest('.card'); if (!c) return;
+  const q = e.target.closest('.qty');
+  if (q){                                          // Mengenfeld auf der Kachel: nicht öffnen
+    const b = e.target.closest('button'); if (!b) return;
+    const r = R.find(x => x.slug === c.dataset.slug), st = r.ystep;
+    setAmt(r, clampQ(r, Math.round((amtOf(r) + st * b.dataset.d) / st) * st));
+    q.querySelector('input').value = fmtQ(amtOf(r));
+    c.querySelector('ul.cing').innerHTML = cardIng(r);
+    return;
+  }
+  openR(c.dataset.slug);
 };
+document.getElementById('grid').addEventListener('input', e => {
+  const c = e.target.closest('.card'); if (!c || !e.target.closest('.qty')) return;
+  const r = R.find(x => x.slug === c.dataset.slug), v = parseQ(e.target.value);
+  if (v > 0 && v <= (r.ymax || 20)) { setAmt(r, v); c.querySelector('ul.cing').innerHTML = cardIng(r); }
+});
+document.getElementById('grid').addEventListener('change', e => {
+  const c = e.target.closest('.card'); if (!c || !e.target.closest('.qty')) return;
+  const r = R.find(x => x.slug === c.dataset.slug), v = parseQ(e.target.value);
+  setAmt(r, v > 0 ? clampQ(r, v) : r.yld); e.target.value = fmtQ(amtOf(r));
+  c.querySelector('ul.cing').innerHTML = cardIng(r);
+});
+document.getElementById('grid').addEventListener('keydown', e => {
+  if (e.key === 'Enter' && e.target.closest('.qty')) e.target.blur();
+});
 document.getElementById('ov').onclick = e => { if (e.target.id === 'ov') closeR(); };
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && cur) closeR();
