@@ -1,10 +1,11 @@
 // Rezepte aus dem Trello-Board, übertragen am 25.11.2026; dazu Rezepte aus Kochbüchern (origin "Buch", source = Buch/Kapitel/Seite), ab 19.12.2026.
 // Felder: slug, name, region (Trello-Liste), also (weitere Regionen), tags, yld/yunit (Portionen; mit ystep/ymax freie Mengeneingabe, z. B. Liter),
 // min (Minuten), kcal, ing (Zeilen mit '# ' = Zwischenüberschrift), steps, variants, notes, links [[Text, URL]],
-// img, credit {text,url}, kind ('recipe' | 'note'). Platz für spätere Nährstoffe: nutr {eisen_mg: …}.
+// img, credit {text,url}, kind ('recipe' | 'note'), added (Datum der Aufnahme JJJJ-MM-TT, für „Neu hinzugefügt“; bei neuen Rezepten immer setzen). Platz für spätere Nährstoffe: nutr {eisen_mg: …}.
 window.REZEPTE_TRELLO = [
  {
   "slug": "blumenkohlbratlinge",
+  "added": "2026-11-25",
   "name": "Blumenkohlbratlinge",
   "region": "Mitteleuropa",
   "yld": 6,
@@ -37,6 +38,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "bohneneintopf-mit-feta",
+  "added": "2026-11-25",
   "name": "Bohneneintopf mit Feta",
   "region": "Mitteleuropa",
   "yld": null,
@@ -74,6 +76,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "flammkuchen",
+  "added": "2026-11-25",
   "name": "Flammkuchen",
   "region": "Mitteleuropa",
   "yld": 2,
@@ -129,6 +132,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "gemuese-pasteten",
+  "added": "2026-11-25",
   "name": "Gemüsestrudel / Blätterteigtaschen („Pasteten“)",
   "region": "Mitteleuropa",
   "yld": null,
@@ -165,6 +169,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "kartoffelpuffer",
+  "added": "2026-11-25",
   "name": "Kartoffelpuffer (Thermomix)",
   "region": "Mitteleuropa",
   "yld": 3,
@@ -200,6 +205,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "hokkaido-kuerbissuppe",
+  "added": "2026-11-25",
   "name": "Kürbissuppe (Hokkaido)",
   "region": "Mitteleuropa",
   "yld": 6,
@@ -247,6 +253,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "maronensuppe",
+  "added": "2026-11-25",
   "name": "Maronensuppe",
   "region": "Mitteleuropa",
   "also": [
@@ -293,6 +300,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "ofenkaese-baguette",
+  "added": "2026-11-25",
   "name": "Ofenkäse mit Baguette",
   "region": "Mitteleuropa",
   "yld": 2,
@@ -328,6 +336,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "pasteten-gemuese-sahne",
+  "added": "2026-11-25",
   "name": "Pasteten mit Gemüse-Sahne-Füllung",
   "region": "Mitteleuropa",
   "yld": 4,
@@ -368,6 +377,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "pilzbratlinge",
+  "added": "2026-11-25",
   "name": "Pilzbratlinge",
   "region": "Mitteleuropa",
   "yld": 8,
@@ -403,6 +413,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "ratatouille",
+  "added": "2026-11-25",
   "name": "Ratatouille",
   "region": "Mitteleuropa",
   "yld": 4,
@@ -442,6 +453,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "spargel-pfannkuchen",
+  "added": "2026-11-25",
   "name": "Spargel-Pfannkuchen mit Béchamel",
   "region": "Mitteleuropa",
   "yld": 4,
@@ -494,6 +506,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "ueberbackene-suesskartoffel",
+  "added": "2026-11-25",
   "name": "Überbackene Süßkartoffel",
   "region": "Mitteleuropa",
   "yld": 2,
@@ -523,6 +536,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "bruschetta",
+  "added": "2026-11-25",
   "name": "Bruschetta (3 Varianten)",
   "region": "Mediterran",
   "yld": 4,
@@ -580,6 +594,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "kuerbis-zucchini-suppe",
+  "added": "2026-11-25",
   "name": "Kürbis-Zucchini-Suppe",
   "region": "Mediterran",
   "yld": 6,
@@ -620,6 +635,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "mediterranes-ofengemuese-kichererbsen-minzjoghurt",
+  "added": "2026-11-25",
   "name": "Mediterranes Ofengemüse mit Kichererbsen und Minzjoghurt",
   "region": "Mediterran",
   "yld": null,
@@ -671,6 +687,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "ofengemuese-ziegenkaese-zimt-tomatendip",
+  "added": "2026-11-25",
   "name": "Ofengemüse mit gratiniertem Ziegenkäse und Zimt-Tomatendip",
   "region": "Mediterran",
   "yld": null,
@@ -713,6 +730,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "pasta-al-limone",
+  "added": "2026-11-25",
   "name": "Pasta al Limone (One Pot)",
   "region": "Mediterran",
   "yld": 2,
@@ -752,6 +770,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "pasta-mit-burrata",
+  "added": "2026-11-25",
   "name": "Pasta mit Burrata",
   "region": "Mediterran",
   "yld": 4,
@@ -795,6 +814,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "pizza-belag",
+  "added": "2026-11-25",
   "name": "Pizza (Belag)",
   "region": "Mediterran",
   "yld": null,
@@ -844,6 +864,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "pizzateig",
+  "added": "2026-11-25",
   "name": "Pizzateig",
   "region": "Mediterran",
   "yld": 6,
@@ -888,6 +909,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "risotto",
+  "added": "2026-11-25",
   "name": "Risotto",
   "region": "Mediterran",
   "yld": 4,
@@ -929,6 +951,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "spaghetti-varianten",
+  "added": "2026-11-25",
   "name": "Spaghetti (verschiedene Varianten)",
   "region": "Mediterran",
   "yld": 2,
@@ -974,6 +997,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "couscoussalat",
+  "added": "2026-11-25",
   "name": "Couscoussalat",
   "region": "Orientalisch",
   "yld": null,
@@ -1009,6 +1033,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "gewuerz-couscous-petersilie-zitrone",
+  "added": "2026-11-25",
   "name": "Gewürz-Couscous mit Gemüse in Petersilien-Zitronen-Marinade",
   "region": "Orientalisch",
   "yld": null,
@@ -1058,6 +1083,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "kichererbsen-bulgur-puffer",
+  "added": "2026-11-25",
   "name": "Kichererbsen-Bulgur-Puffer",
   "region": "Orientalisch",
   "yld": null,
@@ -1097,6 +1123,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "shakshuka",
+  "added": "2026-11-25",
   "name": "Shakshuka mit Kidneybohnen und Paprika",
   "region": "Orientalisch",
   "yld": 4,
@@ -1135,6 +1162,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "beluga-linsen-curry",
+  "added": "2026-11-25",
   "name": "Belugalinsen-Curry (Dal Makhani)",
   "region": "Indisch",
   "yld": 6,
@@ -1186,6 +1214,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "linsen-dal-mit-spinat",
+  "added": "2026-11-25",
   "name": "Linsen-Dal mit Spinat",
   "region": "Indisch",
   "yld": 4,
@@ -1224,6 +1253,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "rote-linsen-dal",
+  "added": "2026-11-25",
   "name": "Rote Linsen Dal (mit Kichererbsen und Erdnüssen)",
   "region": "Indisch",
   "yld": null,
@@ -1276,6 +1306,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "chili-sin-carne",
+  "added": "2026-11-25",
   "name": "Chili sin Carne",
   "region": "Mexikanisch",
   "yld": 6,
@@ -1329,6 +1360,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "fajitas",
+  "added": "2026-11-25",
   "name": "Fajitas",
   "region": "Mexikanisch",
   "yld": 4,
@@ -1382,6 +1414,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "asia-nudelpfanne-tofu",
+  "added": "2026-11-25",
   "name": "Asia-Nudelpfanne mit Tofu",
   "region": "Asiatisch",
   "yld": 4,
@@ -1438,6 +1471,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "glasnudelsalat",
+  "added": "2026-11-25",
   "name": "Glasnudelsalat",
   "region": "Asiatisch",
   "yld": null,
@@ -1474,6 +1508,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "sommerrollen",
+  "added": "2026-11-25",
   "name": "Sommerrollen mit Erdnusssoße",
   "region": "Asiatisch",
   "yld": 6,
@@ -1525,6 +1560,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "syrniki",
+  "added": "2026-11-25",
   "name": "Syrniki (Quarkpfannkuchen)",
   "region": "Osteuropäisch",
   "yld": 10,
@@ -1567,6 +1603,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "apfel-spekulatius-creme",
+  "added": "2026-11-25",
   "name": "Apfel-Spekulatius-Creme (Weihnachtsdessert)",
   "region": "Weihnachtsessen",
   "yld": 8,
@@ -1611,6 +1648,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "pilzgulasch",
+  "added": "2026-11-25",
   "name": "Pilzgulasch",
   "region": "Weihnachtsessen",
   "yld": 2,
@@ -1659,6 +1697,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "rotkraut-maronen",
+  "added": "2026-11-25",
   "name": "Rotkraut mit Maronen",
   "region": "Weihnachtsessen",
   "yld": null,
@@ -1684,6 +1723,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "semmelknoedel",
+  "added": "2026-11-25",
   "name": "Semmelknödel",
   "region": "Weihnachtsessen",
   "yld": 15,
@@ -1719,6 +1759,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "alternative-hauptgerichte",
+  "added": "2026-11-25",
   "name": "Alternative Hauptgerichte (Weihnachten)",
   "region": "Weihnachtsessen",
   "kind": "note",
@@ -1753,6 +1794,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "blaetterteig-dreiecke-spinat-feta",
+  "added": "2026-11-25",
   "name": "Blätterteig-Dreiecke mit Spinat und Feta",
   "region": "Backen & Süßes",
   "yld": null,
@@ -1794,6 +1836,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "kanelbullar",
+  "added": "2026-11-25",
   "name": "Kanelbullar",
   "region": "Backen & Süßes",
   "yld": null,
@@ -1867,6 +1910,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "nusskranz",
+  "added": "2026-11-25",
   "name": "Kuchen ohne schlechtes Gewissen (Nusskranz)",
   "region": "Backen & Süßes",
   "yld": 14,
@@ -1926,6 +1970,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "scones",
+  "added": "2026-11-25",
   "name": "Scones",
   "region": "Backen & Süßes",
   "yld": 9,
@@ -1974,6 +2019,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "zimtschnecken-thermomix",
+  "added": "2026-11-25",
   "name": "Zimtschnecken (Thermomix)",
   "region": "Backen & Süßes",
   "yld": null,
@@ -2029,6 +2075,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "zitronenmuffins",
+  "added": "2026-11-25",
   "name": "Zitronenmuffins",
   "region": "Backen & Süßes",
   "yld": 12,
@@ -2073,6 +2120,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "brot",
+  "added": "2026-11-25",
   "name": "Brot",
   "region": "Backen & Süßes",
   "kind": "note",
@@ -2095,6 +2143,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "apfelkuechle-boskoop",
+  "added": "2026-11-25",
   "name": "Apfelküchle (Boskoop, 1 Portion)",
   "region": "Dessert",
   "yld": 1,
@@ -2134,6 +2183,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "apfelkuechle",
+  "added": "2026-11-25",
   "name": "Apfelküchle mit Zimtzucker",
   "region": "Dessert",
   "yld": 4,
@@ -2178,6 +2228,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "bananen-pancakes",
+  "added": "2026-11-25",
   "name": "Bananen-Pancakes",
   "region": "Dessert",
   "yld": 12,
@@ -2222,6 +2273,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "fondant-au-chocolat",
+  "added": "2026-11-25",
   "name": "Fondant au Chocolat",
   "region": "Dessert",
   "yld": 4,
@@ -2261,6 +2313,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "griessbrei",
+  "added": "2026-11-25",
   "name": "Grießbrei",
   "region": "Dessert",
   "yld": 2,
@@ -2298,6 +2351,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "kaiserschmarrn",
+  "added": "2026-11-25",
   "name": "Kaiserschmarrn",
   "region": "Dessert",
   "yld": 4,
@@ -2341,6 +2395,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "milchreis",
+  "added": "2026-11-25",
   "name": "Milchreis",
   "region": "Dessert",
   "yld": 4,
@@ -2380,6 +2435,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "pfannkuchenteig",
+  "added": "2026-11-25",
   "name": "Pfannkuchen (Grundteig)",
   "region": "Dessert",
   "yld": 8,
@@ -2418,6 +2474,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "porridge",
+  "added": "2026-11-25",
   "name": "Porridge",
   "region": "Dessert",
   "yld": 4,
@@ -2451,6 +2508,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "fruehstuecksei",
+  "added": "2026-11-25",
   "name": "Frühstücksei – Kochzeiten",
   "region": "Sonstiges",
   "yld": null,
@@ -2492,6 +2550,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "kichererbsen-burger",
+  "added": "2026-11-25",
   "name": "Kichererbsen-Burger",
   "region": "Sonstiges",
   "yld": 4,
@@ -2541,6 +2600,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "suesskartoffel-kichererbsen-guacamole",
+  "added": "2026-11-25",
   "name": "Süßkartoffel mit Kichererbsen und Guacamole",
   "region": "Sonstiges",
   "yld": 3,
@@ -2586,6 +2646,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "kidneybohnen-burger",
+  "added": "2026-11-25",
   "name": "Veggie Burger mit Kidneybohnen",
   "region": "Sonstiges",
   "yld": 5,
@@ -2634,6 +2695,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "veggie-burger-walnussbratling",
+  "added": "2026-11-25",
   "name": "Veggie Burger mit Walnussbratling, Ziegenkäse und Feigen",
   "region": "Sonstiges",
   "yld": 4,
@@ -2692,6 +2754,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "ingwersirup",
+  "added": "2026-11-25",
   "name": "Zitronen-Ingwersirup",
   "region": "Sonstiges",
   "yld": 1,
@@ -2740,6 +2803,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "special-gerichte",
+  "added": "2026-11-25",
   "name": "Special-Gerichte (Übersicht)",
   "region": "Sonstiges",
   "kind": "note",
@@ -2756,6 +2820,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "ideen-aus-menues",
+  "added": "2026-11-25",
   "name": "Ideen aus Menüs",
   "region": "Ideen",
   "kind": "note",
@@ -2779,6 +2844,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "ideen-herzhaft",
+  "added": "2026-11-25",
   "name": "Ideen: Herzhaft",
   "region": "Ideen",
   "kind": "note",
@@ -2795,6 +2861,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "ideen-suesses",
+  "added": "2026-11-25",
   "name": "Ideen: Süßes",
   "region": "Ideen",
   "kind": "note",
@@ -2813,6 +2880,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "tee-selbst-mischen",
+  "added": "2026-11-25",
   "name": "Tee selbst mischen",
   "region": "Ideen",
   "kind": "note",
@@ -2829,6 +2897,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "who-empfehlungen",
+  "added": "2026-11-25",
   "name": "WHO-Empfehlungen für gesunde Ernährung",
   "region": "WHO-Empfehlungen",
   "kind": "note",
@@ -2858,6 +2927,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "kakao-bircher-banane",
+  "added": "2026-12-19",
   "name": "Kakao-Bircher mit Banane",
   "region": "Frühstück",
   "yld": 2,
@@ -2899,6 +2969,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "apfel-porridge-leinsamen",
+  "added": "2026-12-19",
   "name": "Apfel-Porridge mit Leinsamen",
   "region": "Frühstück",
   "yld": 2,
@@ -2944,6 +3015,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "vollkorn-pancakes-quark",
+  "added": "2026-12-19",
   "name": "Vollkorn-Pancakes mit Quark",
   "region": "Frühstück",
   "yld": 2,
@@ -2991,6 +3063,7 @@ window.REZEPTE_TRELLO = [
  },
  {
   "slug": "walnuss-hafer-baguette",
+  "added": "2026-12-19",
   "name": "Walnuss-Hafer-Baguette",
   "region": "Frühstück",
   "also": [

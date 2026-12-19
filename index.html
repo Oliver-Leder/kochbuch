@@ -252,6 +252,7 @@ ul.shop small{display:block;font-size:11.5px;color:var(--ink2);text-decoration:n
   <label class="sortsel">Sortieren
     <select id="sort">
       <option value="">Standard</option>
+      <option value="new">Neu hinzugefügt</option>
       <option value="fe">Eisen ↓</option>
       <option value="b12">Vitamin B12 ↓</option>
     </select></label>
@@ -307,7 +308,12 @@ const TAGS = ["Viel Eisen", "Viel B12", "Schnell", "Vegetarisch", "Vegan", "Glut
 let active = new Set(), region = null, query = "";
 let grouped = localStorage.getItem('kochbuch-grouped') === '1';
 let sortBy = localStorage.getItem('kochbuch-sort') || '';
-const sorted = l => !sortBy ? l : [...l].sort((a, b) => ((b.nutr||{})[sortBy] ?? -1) - ((a.nutr||{})[sortBy] ?? -1));
+// „Neu hinzugefügt“: nach Feld added (JJJJ-MM-TT), neueste zuerst; REWE-Rezepte seit 03.09.2026, ohne Datum = ganz neu.
+// Bei gleichem Datum steht das später in der Liste eingetragene Rezept vorn.
+R.forEach((r, i) => { r._i = i; if (r.origin === 'REWE' && !r.added) r.added = '2026-09-03'; });
+const byNew = (a, b) => (b.added || '9999').localeCompare(a.added || '9999') || b._i - a._i;
+const sorted = l => !sortBy ? l : sortBy === 'new' ? [...l].sort(byNew)
+  : [...l].sort((a, b) => ((b.nutr||{})[sortBy] ?? -1) - ((a.nutr||{})[sortBy] ?? -1));
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const FR = {0.25:'¼',0.5:'½',0.75:'¾',0.33:'⅓',0.67:'⅔',0.2:'⅕',0.13:'⅛'};

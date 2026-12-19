@@ -12,6 +12,6 @@ Statische Website mit Rezepten aus dem Trello-Board „Foodporn“, den Reis- & 
 - `img/`: Bilder zu den Trello- und Buchrezepten (Buchrezepte: Foto aus dem Buch abfotografiert und zugeschnitten; kcal und Makros laut Buch, in `tools/makros.py` unter `BOOK` hinterlegt)
 - Live: https://oliver-leder.github.io/kochbuch/
 
-Jedes Rezept hat das Feld `region` (die Trello-Liste) als Metadatum. Über die Filter „Viel Eisen“ (ab 3,7 mg pro Portion, etwa ⅓ des Tagesbedarfs) und „Viel B12“ (ab 1 µg, ¼ des Tagesbedarfs) sowie die Sortierung nach Eisen oder B12 lassen sich passende Gerichte finden.
+Jedes Rezept hat das Feld `region` (die Trello-Liste) als Metadatum. Über die Filter „Viel Eisen“ (ab 3,7 mg pro Portion, etwa ⅓ des Tagesbedarfs) und „Viel B12“ (ab 1 µg, ¼ des Tagesbedarfs) sowie die Sortierung nach Eisen oder B12 lassen sich passende Gerichte finden. Die Sortierung „Neu hinzugefügt“ zeigt die zuletzt aufgenommenen Rezepte zuerst; dafür hat jedes Rezept in `rezepte.js` das Feld `added` (JJJJ-MM-TT), bei neuen Rezepten bitte mit eintragen.
 
 Deployment läuft über GitHub Pages: Jeder Push auf `main` aktualisiert die Seite.
