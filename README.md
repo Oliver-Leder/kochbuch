@@ -5,6 +5,8 @@ Statische Website mit Rezepten aus dem Trello-Board „Foodporn“ und den Reis-
 - `index.html`: Seite und Logik; die REWE-Rezepte sind mit eingebetteten Bildern enthalten
 - `rezepte.js`: die Rezepte aus Trello als Daten (Region, Tags, Zutaten, Schritte, Varianten, Notizen, Links, Bildnachweis)
 - `naehrwerte.js`: Eisen und Vitamin B12 pro Person (aus den Zutaten berechnet; Nährwerte aus dem Bundeslebensmittelschlüssel 4.0 des Max Rubner-Instituts, CC BY 4.0, ergänzend USDA FoodData Central). Ohne Portionsangabe sind 2 Personen angenommen.
+- `makros.js`: kcal, Eiweiß, Fett, Kohlenhydrate und Zucker pro Portion, geschätzt aus den Zutaten mit `tools/makros.py` (nach Rezeptänderungen neu laufen lassen: `python3 tools/makros.py`)
+- `plan.js`: Wochenplan und Einkaufsliste. Der Button „＋ Plan & Einkauf“ auf jeder Kachel legt das Rezept in die Spalte „Offen“ und die Zutaten auf die Einkaufsliste. Im Plan lassen sich Rezepte Tagen und Mahlzeiten zuordnen (ziehen oder Auswahlfeld), pro Tag steht die Summe der Nährwerte pro Portion. „Automatisch anordnen“ verteilt offene Rezepte: Süßes früh, Fettreiches mittags, Eiweißreiches abends, abends eher leichter (Regeln und Quellen stehen im Plan). Gespeichert wird im Browser (localStorage).
 - `b12.html`: Unterseite zu Vitamin B12 mit Bedarf (Mann/Frau, 30 J.), Lebensmitteltabelle mit Quelle je Wert, Rangliste der Gerichte und Ergänzungen
 - `img/`: Bilder zu den Trello-Rezepten
 - Live: https://oliver-leder.github.io/kochbuch/
