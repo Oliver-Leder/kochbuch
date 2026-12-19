@@ -309,7 +309,7 @@ PAGE.addEventListener('click', e => {
   if (delx){ S.extra = S.extra.filter(x => x.id !== delx.dataset.delx); delete S.checked['x|' + delx.dataset.delx]; save(); return paint(); }
   if (e.target.closest('[data-uncheck]')){ S.checked = {}; save(); return paint(); }
   if (e.target.closest('[data-copy]')){
-    const txt = shopping().filter(x => !S.checked[x.key]).map(x => '- ' + (x.amt ? x.amt + ' ' : '') + x.txt).join('\n');
+    const txt = shopping().filter(x => !S.checked[x.key]).map(x => '- ' + (x.amt ? x.amt + ' ' : '') + x.txt + (x.from.length ? ' (' + x.from.join(', ') + ')' : '') + (x.stock ? ' [Vorrat prüfen]' : '')).join('\n');
     navigator.clipboard.writeText(txt).then(() => note('Offene Einträge kopiert.'), () => note('Kopieren nicht möglich.'));
     return;
   }
