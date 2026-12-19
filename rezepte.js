@@ -1,5 +1,5 @@
 // Rezepte aus dem Trello-Board, übertragen am 25.11.2026.
-// Felder: slug, name, region (Trello-Liste), also (weitere Regionen), tags, yld/yunit (Portionen),
+// Felder: slug, name, region (Trello-Liste), also (weitere Regionen), tags, yld/yunit (Portionen; mit ystep/ymax freie Mengeneingabe, z. B. Liter),
 // min (Minuten), kcal, ing (Zeilen mit '# ' = Zwischenüberschrift), steps, variants, notes, links [[Text, URL]],
 // img, credit {text,url}, kind ('recipe' | 'note'). Platz für spätere Nährstoffe: nutr {eisen_mg: …}.
 window.REZEPTE_TRELLO = [
@@ -2694,7 +2694,10 @@ window.REZEPTE_TRELLO = [
   "slug": "ingwersirup",
   "name": "Zitronen-Ingwersirup",
   "region": "Sonstiges",
-  "yld": null,
+  "yld": 1,
+  "yunit": "Liter Sirup",
+  "ystep": 0.25,
+  "ymax": 10,
   "min": 40,
   "tags": [
    "Vegetarisch",
@@ -2702,18 +2705,24 @@ window.REZEPTE_TRELLO = [
   ],
   "ing": [
    "300 g Bio-Ingwer",
-   "5 unbehandelte Zitronen",
+   "5 unbehandelte Bio-Zitronen",
    "500 g flüssiger Honig",
    "1 l Wasser",
    "1 Bund Thymian oder Salbei (optional)",
-   "1 Prise Kurkuma"
+   "1 Prise Kurkuma (optional, färbt stark gelb)"
   ],
   "steps": [
-   "Ingwer mit Schale fein hacken (Thermomix: 10 Sek./Stufe 7), Zitronen halbieren.",
-   "Ingwer, Zitronen und Kräuter mit 1 l Wasser ca. 20 Minuten bei mittlerer Hitze köcheln (Thermomix: 20 Min./80 °C/Stufe 1).",
-   "Durch ein feines Sieb abgießen, Zitronen gut auspressen.",
-   "Auf ca. 40 °C abkühlen lassen, dann Honig (und Kurkuma) einrühren.",
-   "Noch warm in gut verschließbare Flaschen füllen. Als Shot oder Erkältungssaft."
+   "Ingwer mit Schale fein hacken, nach Wunsch zusammen mit den Kräutern (Thermomix: 10 Sek./Stufe 7). Zitronen halbieren.",
+   "Ingwer, Zitronen und Kräuter mit dem Wasser in einen Topf geben und ca. 20 Minuten bei mittlerer Hitze köcheln, dabei gelegentlich umrühren (Thermomix: 20 Min./80 °C/Stufe 1).",
+   "Durch ein feines Sieb abgießen, Zitronen gut auspressen und den Saft zurück in den sauberen Topf geben.",
+   "Auf ca. 40 °C abkühlen lassen (Temperatur messen), dann Honig und Kurkuma einrühren (Thermomix: kurz Stufe 3–4).",
+   "Noch warm in ausgekochte, gut verschließbare Flaschen füllen."
+  ],
+  "notes": [
+   "Ergibt ca. 1 Liter (etwa 4 Flaschen à 250 ml), je nach Größe der Zitronen.",
+   "Gut verschlossen und kühl gelagert mehrere Wochen haltbar. Flaschen vorher gründlich auskochen, sonst kann der Saft gären.",
+   "Vorbeugend morgens 1 EL oder ein Shot. Bei Erkältung Erwachsene 3–5× täglich 1 EL, Kinder mind. 3× täglich 1 TL (Hausmittel-Tipp der Autorin).",
+   "Recht scharf, Kinder vorsichtig probieren lassen. Vor dem Trinken schütteln, da sich etwas absetzt."
   ],
   "links": [
    [

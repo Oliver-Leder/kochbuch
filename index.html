@@ -101,6 +101,10 @@ h3.sec{font-size:20px;margin-bottom:12px;padding-bottom:8px;border-bottom:2px so
   color:var(--ink);font-size:17px;cursor:pointer;line-height:1}
 .portions button:hover{border-color:var(--accent);color:var(--accent)}
 .portions .n{min-width:2.2em;text-align:center;font-weight:700;color:var(--ink);font-size:16px}
+.portions input.n{width:4.2em;height:30px;border:1px solid var(--line);border-radius:8px;background:var(--card);
+  font-family:inherit;padding:0 4px;-moz-appearance:textfield}
+.portions input.n::-webkit-inner-spin-button,.portions input.n::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.portions input.n:focus{outline:none;border-color:var(--accent)}
 ul.ing{list-style:none;margin:0;padding:0}
 ul.ing li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:15px;display:flex;gap:10px;
   cursor:pointer;align-items:baseline}
@@ -333,11 +337,17 @@ function closeR(push){
 }
 const list = (title, items) => items && items.length
   ? `<div class="extra"><h3 class="sec">${title}</h3><ul>${items.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
-function paint(){
-  const r = cur, f = r.yld ? portions / r.yld : 1;
-  const ings = (r.ing||[]).map(line => isHd(line)
+const ingHtml = (r, f) => (r.ing||[]).map(line => isHd(line)
       ? `<li class="hd">${esc(line.slice(2))}</li>`
       : (p => `<li><span class="dot"></span><span>${p.amt ? `<span class="amt">${esc(p.amt)}</span> ` : ''}${esc(p.rest)}</span></li>`)(ing(line, f))).join('');
+function paintIng(){
+  const ul = document.querySelector('#sheet ul.ing'); if (!ul || !cur) return;
+  ul.innerHTML = ingHtml(cur, cur.yld ? portions / cur.yld : 1);
+  ul.querySelectorAll('li:not(.hd)').forEach(li => li.onclick = () => li.classList.toggle('done'));
+}
+function paint(){
+  const r = cur, f = r.yld ? portions / r.yld : 1;
+  const ings = ingHtml(r, f);
   const steps = (r.steps||[]).map(s => isHd(s) ? `<li class="hd">${esc(s.slice(2))}</li>` : `<li>${esc(s)}</li>`).join('');
   const links = (r.links||[]).map(([t,u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('');
   document.getElementById('sheet').innerHTML = `
@@ -380,7 +390,8 @@ function paint(){
           <h3 class="sec">Zutaten</h3>
           ${r.yld ? `<div class="portions">
             <button id="minus" title="weniger">−</button>
-            <span class="n" id="pnum">${portions}</span>
+            ${r.ystep ? `<input class="n" id="pnum" type="text" inputmode="decimal" value="${String(portions).replace('.', ',')}" aria-label="Menge in ${esc(r.yunit)}">`
+              : `<span class="n" id="pnum">${portions}</span>`}
             <button id="plus" title="mehr">+</button>
             <span>${esc(r.yunit || 'Portionen')}</span>
           </div>` : ''}
@@ -400,7 +411,16 @@ function paint(){
       </div>
     </div>`;
   document.getElementById('x').onclick = () => closeR();
-  if (r.yld && r.kind !== 'note'){
+  if (r.yld && r.kind !== 'note' && r.ystep){
+    // Freie Mengeneingabe (z. B. Liter): Feld bleibt beim Tippen erhalten, nur die Zutaten werden neu berechnet
+    const st = r.ystep, mx = r.ymax || 20, inp = document.getElementById('pnum');
+    // cur-Prüfung: beim Wechsel des Rezepts feuert das entfernte Feld noch change
+    const set = v => { if (cur !== r) return; portions = Math.round(Math.min(mx, Math.max(st, v)) * 1000) / 1000; inp.value = String(portions).replace('.', ','); paintIng(); };
+    document.getElementById('minus').onclick = () => set(Math.round((portions - st) / st) * st);
+    document.getElementById('plus').onclick = () => set(Math.round((portions + st) / st) * st);
+    inp.oninput = () => { if (cur !== r) return; const v = parseFloat(inp.value.replace(',', '.')); if (v > 0 && v <= mx) { portions = v; paintIng(); } };
+    inp.onchange = () => { const v = parseFloat(inp.value.replace(',', '.')); set(v > 0 ? v : r.yld); };
+  } else if (r.yld && r.kind !== 'note'){
     document.getElementById('minus').onclick = () => { if (portions > 1) { portions--; paint(); } };
     document.getElementById('plus').onclick = () => { if (portions < 48) { portions++; paint(); } };
   }
