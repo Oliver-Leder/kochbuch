@@ -622,5 +622,41 @@ window.MAKROS = {
 "z": 7.7,
 "n": 50,
 "note": "pro 20 ml"
+},
+"kakao-bircher-banane": {
+"kcal": 520,
+"p": 22,
+"f": 11,
+"kh": 75,
+"z": 34.5,
+"n": 2,
+"book": true
+},
+"apfel-porridge-leinsamen": {
+"kcal": 370,
+"p": 21,
+"f": 13,
+"kh": 35,
+"z": 16.5,
+"n": 2,
+"book": true
+},
+"vollkorn-pancakes-quark": {
+"kcal": 480,
+"p": 23,
+"f": 15,
+"kh": 60,
+"z": 31.1,
+"n": 2,
+"book": true
+},
+"walnuss-hafer-baguette": {
+"kcal": 100,
+"p": 3,
+"f": 3,
+"kh": 14,
+"z": 0.2,
+"n": 20,
+"book": true
 }
 };

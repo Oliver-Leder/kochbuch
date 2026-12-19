@@ -35,17 +35,20 @@ function profile(slug){
   const m = M[slug], r = byslug(slug);
   if (!m || !m.kcal) return null;
   const sweetRegion = r && ['Backen & Süßes','Dessert'].includes(r.region);
+  const breakfast = r && [r.region, ...(r.also || [])].includes('Frühstück');
   return {
     kcal: m.kcal, p: m.p, f: m.f, kh: m.kh, z: m.z,
     P: m.p * 4 / m.kcal, F: m.f * 9 / m.kcal, Z: m.z * 4 / m.kcal, KH: m.kh * 4 / m.kcal,
     sweet: sweetRegion || m.z * 4 / m.kcal >= 0.2,
     light: m.kcal < 300 && !sweetRegion,
+    breakfast,
   };
 }
 // Kosten je Mahlzeit (kleiner = passender) und Begründung
 function cost(pr, slot){
   let c = 0; const why = [];
   if (slot === 'f'){
+    if (pr.breakfast){ c -= 4; why.push('Frühstücksrezept'); }
     if (pr.sweet){ c -= 3; why.push('süß → früh am Tag'); }
     else if (pr.kcal < 350 && pr.F < 0.4){ c -= 0.5; why.push('leicht'); }
     else c += 4;                                     // herzhafte Hauptgerichte nicht zum Frühstück
@@ -189,6 +192,7 @@ function sumHtml(s){
 }
 const RULES = `<details class="rules"><summary>Nach welchen Regeln ordnet „Automatisch anordnen“?</summary>
   <ul>
+    <li><b>Frühstücksrezepte morgens:</b> Rezepte aus der Rubrik „Frühstück“ landen bevorzugt in der Spalte Morgens.</li>
     <li><b>Zucker früh, nicht spät:</b> Süßes kommt morgens oder mittags, nie abends. Abends wirkt Insulin schlechter, der Blutzucker steigt nach derselben Mahlzeit stärker an als morgens (<a href="https://www.aok.de/pk/magazin/ernaehrung/gesunde-ernaehrung/dr-angela-bechthold-wie-sinnvoll-chrononutrition-ist/" target="_blank" rel="noopener">AOK-Interview mit Dr. Angela Bechthold, DGE</a>).</li>
     <li><b>Fett eher mittags:</b> In einer Studie des Deutschen Instituts für Ernährungsforschung (DIfE) mit 29 Männern aktivierte ein fettreiches Abendessen entzündungsfördernde Gene im Fettgewebe; Fett früher am Tag verbesserte die Insulinempfindlichkeit (<a href="https://www.wissenschaft.de/gesundheit-medizin/fett-oder-kohlenhydrate-auf-die-tageszeit-kommt-es-an/" target="_blank" rel="noopener">wissenschaft.de, 2026</a>). Gerichte mit über 35 % Energie aus Fett landen deshalb bevorzugt mittags.</li>
     <li><b>Eiweiß gern abends:</b> Eiweißreiche Gerichte (ab etwa 17 % der Energie) kommen bevorzugt abends: Sie lassen den Blutzucker kaum steigen, und 20–40 g Eiweiß am Abend unterstützen den nächtlichen Muskelaufbau (<a href="https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0189-4" target="_blank" rel="noopener">Position Stand der International Society of Sports Nutrition, 2017</a>).</li>

@@ -235,7 +235,7 @@ ul.shop small{display:block;font-size:11.5px;color:var(--ink2);text-decoration:n
 <header class="top"><div class="wrap">
   <div class="eyebrow">Kochbuch &middot; <span id="total"></span> &middot; <a href="b12.html">Vitamin B12 &amp; Eisen →</a></div>
   <h1>Unser Kochbuch</h1>
-  <p class="lede">Gesammelte Rezepte aus dem Trello-Board „Foodporn“ und Reis- &amp; Gemüserezepte von REWE, nach Regionen sortiert. Wo es ein Original gibt, ist es verlinkt.</p>
+  <p class="lede">Gesammelte Rezepte aus dem Trello-Board „Foodporn“, Reis- &amp; Gemüserezepte von REWE und Rezepte aus Kochbüchern, nach Regionen sortiert. Wo es ein Original gibt, ist es verlinkt.</p>
 </div></header>
 
 <div class="tools"><div class="wrap toolrow">
@@ -297,7 +297,7 @@ const dec = v => String(v).replace('.', ',');
 function host(u){ try { return new URL(u).hostname.replace(/^www\./,''); } catch(e) { return 'Quelle'; } }
 
 const REGIONS = ["Mitteleuropa","Mediterran","Orientalisch","Indisch","Mexikanisch","Asiatisch","Osteuropäisch",
-  "Weihnachtsessen","Backen & Süßes","Dessert","Sonstiges","Ideen","WHO-Empfehlungen"];
+  "Weihnachtsessen","Frühstück","Backen & Süßes","Dessert","Sonstiges","Ideen","WHO-Empfehlungen"];
 const regionsOf = r => [r.region, ...(r.also || [])];
 const TAGS = ["Viel Eisen", "Viel B12", "Schnell", "Vegetarisch", "Vegan", "Glutenfrei", "Laktosefrei", "Kalorienarm", "Low Carb", "Risotto", "Pfanne", "Ofengericht", "Auflauf"];
 let active = new Set(), region = null, query = "";
@@ -392,7 +392,7 @@ function card(r){ return `
         <ul class="cing">${cardIng(r)}</ul>` : ''}
         <div class="meta">
           ${r.yld && !r.ystep ? `<span><b>${r.yld}</b> ${esc(r.yunit || 'Portionen')}</span>` : ''}
-          ${r.kcal ? `<span><b>${String(r.kcal).replace(' kcal','')}</b> kcal</span>` : (MK(r.slug) && r.kind !== 'note' ? `<span title="geschätzt pro ${r.nutr && r.nutr.per === 'Stück' ? 'Stück' : 'Portion'}"><b>≈${MK(r.slug).kcal}</b> kcal</span>` : '')}
+          ${r.kcal ? `<span><b>${String(r.kcal).replace(' kcal','')}</b> kcal</span>` : (MK(r.slug) && r.kind !== 'note' ? `<span title="geschätzt pro ${r.nutr && r.nutr.per !== 'Person' ? r.nutr.per : 'Portion'}"><b>≈${MK(r.slug).kcal}</b> kcal</span>` : '')}
           ${r.rat ? `<span class="stars" title="${r.rat} von 5 bei ${r.ratn} Bewertungen">${stars(r.rat)}</span>` : ''}
         </div>
         ${r.nutr ? `<div class="nutr" title="Schätzwerte pro ${esc(r.nutr.per)}">
@@ -463,9 +463,9 @@ function paint(){
       ${r.desc ? `<p class="desc">${esc(r.desc)}</p>` : ''}
       ${r.kind !== 'note' ? planBtn(r, true) : ''}
       ${MK(r.slug) ? (m => `<div class="nutrbox"><table class="nt">
-          <tr><th>Pro ${m.note === 'pro 20 ml' ? '20 ml' : r.nutr && r.nutr.per === 'Stück' ? 'Stück' : 'Portion'}</th><th>Energie</th><th>Eiweiß</th><th>Fett</th><th>Kohlenhydrate</th><th>davon Zucker</th></tr>
+          <tr><th>Pro ${m.note === 'pro 20 ml' ? '20 ml' : r.nutr && r.nutr.per !== 'Person' ? r.nutr.per : 'Portion'}</th><th>Energie</th><th>Eiweiß</th><th>Fett</th><th>Kohlenhydrate</th><th>davon Zucker</th></tr>
           <tr><td></td><td><b>${m.kcal} kcal</b></td><td><b>${g1(m.p)} g</b></td><td><b>${g1(m.f)} g</b></td><td><b>${g1(m.kh)} g</b></td><td><b>${g1(m.z)} g</b></td></tr>
-        </table><small>Geschätzt aus den Zutaten (${g1(m.n)} ${m.note === 'pro 20 ml' ? 'Gläser à 20 ml' : r.nutr && r.nutr.per === 'Stück' ? 'Stück' : 'Portionen'}${m.note && m.note !== 'pro 20 ml' ? '; ' + esc(m.note) : ''}), Richtwerte nach BLS 4.0 und USDA.</small></div>`)(MK(r.slug)) : ''}
+        </table><small>${m.book ? 'Energie, Eiweiß, Fett und Kohlenhydrate laut Kochbuch, Zucker geschätzt' : 'Geschätzt'} aus den Zutaten (${g1(m.n)} ${m.note === 'pro 20 ml' ? 'Gläser à 20 ml' : r.nutr && r.nutr.per !== 'Person' ? (r.nutr.per === 'Scheibe' ? 'Scheiben' : r.nutr.per) : 'Portionen'}${m.note && m.note !== 'pro 20 ml' ? '; ' + esc(m.note) : ''}), Richtwerte nach BLS 4.0 und USDA.</small></div>`)(MK(r.slug)) : ''}
       ${r.nutr ? `<div class="nutrbox">
         <table class="nt">
           <tr><th>Pro ${esc(r.nutr.per)}</th><th>Menge</th><th>Mann, 30 J.</th><th>Frau, 30 J.</th></tr>
@@ -506,7 +506,7 @@ function paint(){
       ${links ? `<div class="extra"><h3 class="sec">Links</h3><ul>${links}</ul></div>` : ''}
       <div class="footlink">
         ${r.origin === 'REWE' ? `Quelle und Foto: <a href="${r.url}" target="_blank" rel="noopener">${r.url}</a>`
-          : `Aus dem Trello-Board übernommen.${r.credit ? ` Foto: ${r.credit.url ? `<a href="${esc(r.credit.url)}" target="_blank" rel="noopener">${esc(r.credit.text)}</a>` : esc(r.credit.text)}` : ''}`}
+          : `${r.origin === 'Buch' ? `Aus dem ${esc(r.source || 'Kochbuch')} übernommen.` : 'Aus dem Trello-Board übernommen.'}${r.credit ? ` Foto: ${r.credit.url ? `<a href="${esc(r.credit.url)}" target="_blank" rel="noopener">${esc(r.credit.text)}</a>` : esc(r.credit.text)}` : ''}`}
       </div>
     </div>`;
   document.getElementById('x').onclick = () => closeR();
@@ -527,7 +527,7 @@ function paint(){
 }
 
 /* ---- Verdrahtung ---- */
-document.getElementById('total').textContent = R.length + ' Rezepte aus Trello & REWE';
+document.getElementById('total').textContent = R.length + ' Rezepte aus Trello, REWE & Kochbüchern';
 document.getElementById('chips').innerHTML =
   TAGS.filter(t => R.some(r => (r.tags||[]).includes(t)))
       .map(t => `<button class="chip" aria-pressed="false" data-tag="${t}">${t}</button>`).join('');

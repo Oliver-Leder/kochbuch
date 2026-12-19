@@ -16,6 +16,7 @@ def f(rx, kcal, p, fat, kh, z, st=100, el=10, dflt=0, pck=None):
 
 ZERO = (0, 0, 0, 0, 0)
 # Reihenfolge wichtig: Spezielles vor Allgemeinem
+f(r'gemahlene vanille|nach belieben|mandelsplitter, leicht', 0, 0, 0, 0, 0)
 f(r'zimtzucker|apfelmus|rote grütze|frisches obst', 0, 0, 0, 0, 0)
 f(r'sahnesteif|backpulver|hefe|tabasco|sriracha|espresso|vanilleextrakt|vanilleschote|^vanille|safran|lorbeer|'
   r'zitronenschale|zitronenabrieb|abrieb|instant|brühe-pulver|mineralwasser|spargelwasser|currypaste|currypulver|'
@@ -41,6 +42,8 @@ f(r'milch', 64, 3.3, 3.5, 4.8, 4.8)
 f(r'ziegenfrischkäse', 210, 11, 18, 1.5, 1.5, el=20, dflt=60)
 f(r'körniger frischkäse', 100, 12, 4.3, 3, 3)
 f(r'frischkäse', 250, 6, 23, 3.5, 3.5, el=20)
+f(r'magerquark', 67, 12, 0.3, 4, 4)
+f(r'skyr', 63, 11, 0.2, 4, 4)
 f(r'tworog|quark', 130, 15, 5, 3.5, 3.5)
 f(r'ricotta', 150, 10, 11, 3, 3)
 f(r'mascarpone', 430, 5, 45, 3.5, 3.5)
@@ -53,6 +56,7 @@ f(r'camembert|ofenkäse|reblochon', 300, 20, 24, 0.5, 0.5, st=250)
 f(r'ziegenkäse', 330, 20, 27, 1, 1, st=45)
 f(r'gouda|cheddar|comté|reibekäse|streukäse|geriebener käse|käse', 360, 25, 29, 0, 0, el=7, dflt=80)
 f(r'pesto', 450, 5, 45, 6, 4, el=15)
+f(r'eigelb', 320, 16, 27, 0.3, 0.3, st=18)
 f(r'\b(ei|eier)\b', 140, 12.5, 9.5, 0.7, 0.7, st=58, dflt=58)
 # Getreide, Teig, Brot
 f(r'reispapier', 340, 6, 0.5, 79, 0, st=9)
@@ -155,6 +159,11 @@ f(r'gurke', 12, 0.6, 0.2, 2, 2, st=400, dflt=400)
 f(r'radieschen', 15, 1, 0.1, 2, 2, st=15)
 f(r'mango', 60, 0.6, 0.4, 13, 13, st=300)
 f(r'äpfel|apfel', 55, 0.3, 0.1, 12, 10.5, st=150)
+f(r'kakao-nibs', 600, 13, 50, 10, 1, el=8)
+f(r'kakaopulver', 360, 20, 21, 11, 1, el=6)
+f(r'getrocknete sauerkirschen', 330, 1.5, 1, 77, 65, el=10)
+f(r'beeren', 40, 1, 0.4, 7, 6)
+f(r'mandeldrink', 13, 0.4, 1.1, 0.1, 0.1)
 f(r'banane', 95, 1.1, 0.2, 20, 17, st=120)
 f(r'zitronensaft|limettensaft', 25, 0.4, 0.1, 2.5, 2, el=15, dflt=15)
 f(r'zitrone|limette', 35, 0.7, 0.3, 3.2, 2.5, st=50)
@@ -180,6 +189,9 @@ UNIT_G = {  # Einheit -> Gramm (None = Stück-/Packungsgewicht der Zutat)
 BUND = {'frühlingszwiebel': 120, 'rucola': 60, 'thymian': 20}
 BIG = {'bohneneintopf-mit-feta': 4, 'mediterranes-ofengemuese-kichererbsen-minzjoghurt': 4,
        'gewuerz-couscous-petersilie-zitrone': 4, 'bruschetta': 4}
+BOOK = {  # Angaben laut Kochbuch pro Portion: kcal, Eiweiß, Fett, KH
+    'kakao-bircher-banane': (520, 22, 11, 75), 'apfel-porridge-leinsamen': (370, 21, 13, 35),
+    'vollkorn-pancakes-quark': (480, 23, 15, 60), 'walnuss-hafer-baguette': (100, 3, 3, 14)}
 HAND = {'walnu': 30, 'spinat': 30, 'rotkohl': 50, 'basilikum': 15}
 UF = {'¼': .25, '½': .5, '¾': .75, '⅓': 1/3, '⅔': 2/3, '⅛': .125}
 UNIT_RX = re.compile(r'^(' + '|'.join(re.escape(u) for u in sorted(UNIT_G, key=len, reverse=True)) + r')(?=\s|$)\s*')
@@ -285,6 +297,9 @@ def main():
         per = [x / n for x in tot]
         out[slug] = {'kcal': round(per[0]), 'p': round(per[1], 1), 'f': round(per[2], 1),
                      'kh': round(per[3], 1), 'z': round(per[4], 1), 'n': n}
+        if slug in BOOK:
+            b = BOOK[slug]
+            out[slug].update(kcal=b[0], p=b[1], f=b[2], kh=b[3], book=True)
         if note: out[slug]['note'] = note
         if debug:
             ref = r.get('kcal')

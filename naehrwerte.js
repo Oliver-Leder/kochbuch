@@ -2300,5 +2300,133 @@ window.NAEHRWERTE = {
 "BLS G480100"
 ]
 ]
+},
+"kakao-bircher-banane": {
+"fe": 3.8,
+"b12": 0.5,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Skyr, Kakao und Kakao-Nibs mit Richtwerten geschätzt",
+"top_b12": [
+[
+"Skyr",
+0.5,
+"Richtwert, geschätzt"
+]
+],
+"top_fe": [
+[
+"Hafer Flocken",
+2.22,
+"BLS C133000"
+],
+[
+"Kakaopulver, schwach entölt",
+0.72,
+"Richtwert, geschätzt"
+],
+[
+"Banane roh",
+0.44,
+"BLS F503100"
+]
+]
+},
+"apfel-porridge-leinsamen": {
+"fe": 3.2,
+"b12": 0.8,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; ohne Topping; Magerquark und Mandeldrink (nicht angereichert) mit Richtwerten geschätzt",
+"top_b12": [
+[
+"Speisequark Magerstufe",
+0.8,
+"Richtwert, geschätzt"
+]
+],
+"top_fe": [
+[
+"Hafer Flocken",
+1.33,
+"BLS C133000"
+],
+[
+"Leinsamen geschrotet",
+1.07,
+"BLS H410400"
+],
+[
+"Speisequark Magerstufe",
+0.3,
+"Richtwert, geschätzt"
+]
+]
+},
+"vollkorn-pancakes-quark": {
+"fe": 3.3,
+"b12": 1.2,
+"per": "Person",
+"n": 2,
+"note": "2 Portionen laut Rezept; Dinkelvollkornmehl, Beeren, Eigelb und Magerquark mit Richtwerten geschätzt",
+"top_b12": [
+[
+"Speisequark Magerstufe",
+0.8,
+"Richtwert, geschätzt"
+],
+[
+"Vollmilch frisch, 3,5 % Fett, pasteurisiert",
+0.19,
+"BLS M111300"
+],
+[
+"Eigelb",
+0.18,
+"Richtwert, geschätzt"
+]
+],
+"top_fe": [
+[
+"Dinkel Vollkornmehl",
+2.0,
+"Richtwert, geschätzt"
+],
+[
+"Beerenmischung",
+0.75,
+"Richtwert, geschätzt"
+],
+[
+"Speisequark Magerstufe",
+0.3,
+"Richtwert, geschätzt"
+]
+]
+},
+"walnuss-hafer-baguette": {
+"fe": 0.8,
+"b12": 0.0,
+"per": "Scheibe",
+"n": 20,
+"note": "Brot: pro Scheibe (ca. 30 g) gerechnet, 20 Scheiben laut Rezept",
+"top_b12": [],
+"top_fe": [
+[
+"Hafer Flocken",
+0.33,
+"BLS C133000"
+],
+[
+"Dinkel Vollkornmehl",
+0.3,
+"Richtwert, geschätzt"
+],
+[
+"Dinkel Mehl, Type 630",
+0.07,
+"BLS C234000"
+]
+]
 }
 };

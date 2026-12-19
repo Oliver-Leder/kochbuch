@@ -1,4 +1,4 @@
-// Rezepte aus dem Trello-Board, übertragen am 25.11.2026.
+// Rezepte aus dem Trello-Board, übertragen am 25.11.2026; dazu Rezepte aus Kochbüchern (origin "Buch", source = Buch/Kapitel/Seite), ab 19.12.2026.
 // Felder: slug, name, region (Trello-Liste), also (weitere Regionen), tags, yld/yunit (Portionen; mit ystep/ymax freie Mengeneingabe, z. B. Liter),
 // min (Minuten), kcal, ing (Zeilen mit '# ' = Zwischenüberschrift), steps, variants, notes, links [[Text, URL]],
 // img, credit {text,url}, kind ('recipe' | 'note'). Platz für spätere Nährstoffe: nutr {eisen_mg: …}.
@@ -2855,5 +2855,183 @@ window.REZEPTE_TRELLO = [
    "url": "https://commons.wikimedia.org/wiki/File:Vegetable_Stall,_Brigg_Market_-_geograph.org.uk_-_1725905.jpg"
   },
   "origin": "Trello"
+ },
+ {
+  "slug": "kakao-bircher-banane",
+  "name": "Kakao-Bircher mit Banane",
+  "region": "Frühstück",
+  "yld": 2,
+  "min": 10,
+  "tags": [
+   "Vegetarisch",
+   "Ballaststoffreich",
+   "Beauty Food"
+  ],
+  "ing": [
+   "100 g zarte Haferflocken",
+   "2 EL Kakaopulver",
+   "125 ml kaltes Wasser",
+   "2 Bananen (am besten grüne, leicht unreife)",
+   "200 g Skyr",
+   "1 EL Ahornsirup",
+   "2 EL Kakao-Nibs",
+   "2 EL getrocknete Sauerkirschen"
+  ],
+  "steps": [
+   "Haferflocken, Kakaopulver und 125 ml kaltes Wasser in einer Schüssel verrühren. Den Mix abgedeckt mindestens 8 Stunden – am besten über Nacht – in den Kühlschrank stellen.",
+   "Am nächsten Morgen die Bananen schälen, 1 Banane mit einer Gabel fein zerdrücken, die andere Banane in Scheiben schneiden. Das Bananenmus, den Skyr und den Ahornsirup unter die Flockenmischung heben. Das Müsli auf Schalen verteilen.",
+   "Die Bananenscheiben, Kakao-Nibs und getrocknete Kirschen auf dem Müsli verteilen."
+  ],
+  "notes": [
+   "Zubereitung 10 Minuten, dazu 8 Stunden Quellzeit (am besten über Nacht).",
+   "Laut Buch pro Portion ca. 520 kcal, 22 g Eiweiß, 11 g Fett, 75 g Kohlenhydrate.",
+   "Kakao-Nibs werden aus zerkleinerten reinen Kakaobohnen ohne Zusatz von Zucker hergestellt – sie sind daher kalorienarm und besonders nährstoffreich. Wie dunkle Schokolade fördern sie die Herzgesundheit und wirken stimmungsaufhellend.",
+   "Tipp: Bananen sind echte „Kraftpakete“, die mit B-Vitaminen, Magnesium und Kalium viel Gutes für die Gesundheit zu bieten haben. Allerdings enthalten sie neben Traubenzucker (Glukose) auch reichlich Fruchtzucker (Fruktose), weshalb man sie nur in Maßen genießen sollte. Am besten grüne, leicht unreife Bananen verwenden, die noch nicht so viel Fruchtzucker entwickelt haben."
+  ],
+  "kcal": "520 kcal",
+  "img": "img/kakao-bircher-banane.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch (S. 51)"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Frühstück“, S. 50"
+ },
+ {
+  "slug": "apfel-porridge-leinsamen",
+  "name": "Apfel-Porridge mit Leinsamen",
+  "region": "Frühstück",
+  "yld": 2,
+  "min": 10,
+  "tags": [
+   "Schnell",
+   "Vegetarisch",
+   "Proteinreich",
+   "Glutenfrei"
+  ],
+  "ing": [
+   "1 großer säuerlicher Apfel (z. B. Elstar)",
+   "250 ml ungesüßter Mandeldrink",
+   "6 EL Haferflocken",
+   "4 EL geschrotete Leinsamen",
+   "gemahlene Vanille",
+   "Zimtpulver",
+   "200 g Magerquark",
+   "# Nach Belieben zum Garnieren",
+   "Mandelsplitter, leicht angeröstet",
+   "Apfelschnitze"
+  ],
+  "steps": [
+   "Den Apfel waschen, vierteln, entkernen und in kleine Würfel schneiden. Die Apfelstücke in einem kleinen Topf mit dem Mandeldrink erhitzen.",
+   "Die Haferflocken und Leinsamen hinzufügen und unterrühren. Alles bei mittlerer Hitze unter Rühren zu einem sämigen Brei kochen.",
+   "Den Porridge mit gemahlener Vanille und Zimt abschmecken und zuletzt den Quark unterrühren.",
+   "Den Porridge auf Schalen verteilen und nach Belieben mit leicht angerösteten Mandelsplittern und Apfelschnitzen garnieren."
+  ],
+  "notes": [
+   "Laut Buch pro Portion ca. 370 kcal, 21 g Eiweiß, 13 g Fett, 35 g Kohlenhydrate.",
+   "Ein knuspriges Topping aus gerösteten Mandelsplittern, Walnüssen, Kürbiskernen und Co. sorgt nicht nur für Biss – es gibt dem Frühstück auch einen Extra-Gesundheitskick.",
+   "Tipp: Dieser proteinreiche Porridge macht lange satt, hält den Blutzucker in Balance und lässt voller Energie in den Tag starten. Das Gute: Der Frühstücksbrei kommt ganz ohne Süßungsmittel aus, stattdessen sorgen Zimt und Vanille für Geschmack. Perfekt für alle, die ihren Zuckerkonsum reduzieren und Heißhunger-Attacken clever austricksen wollen.",
+   "Glutenfrei nur mit als glutenfrei gekennzeichneten Haferflocken."
+  ],
+  "kcal": "370 kcal",
+  "img": "img/apfel-porridge-leinsamen.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Frühstück“"
+ },
+ {
+  "slug": "vollkorn-pancakes-quark",
+  "name": "Vollkorn-Pancakes mit Quark",
+  "region": "Frühstück",
+  "yld": 2,
+  "min": 20,
+  "tags": [
+   "Pfanne",
+   "Vegetarisch",
+   "Antientzündlich",
+   "Proteinreich"
+  ],
+  "ing": [
+   "100 g Dinkelvollkornmehl",
+   "1 TL Weinsteinbackpulver",
+   "2 EL Rohrohrzucker",
+   "Salz",
+   "1 Eigelb (Größe M)",
+   "100 ml Milch",
+   "4 EL Mineralwasser (mit Kohlensäure)",
+   "300 g gemischte Beeren (z. B. Himbeeren, Erdbeeren, Heidelbeeren)",
+   "½ Bio-Zitrone",
+   "200 g Magerquark",
+   "1 Msp. gemahlene Vanille",
+   "2 EL Öl"
+  ],
+  "steps": [
+   "Mehl, Backpulver, Zucker und 1 Prise Salz in einer Rührschüssel mischen. Eigelb, Milch und 2 EL Mineralwasser nach und nach mit dem Schneebesen unterrühren, bis ein glatter, dickflüssiger Teig entstanden ist. Den Teig etwa 30 Minuten abgedeckt quellen lassen.",
+   "Währenddessen die Beeren in einem Sieb abbrausen, abtropfen lassen und vorsichtig trocken tupfen. Die Zitronenhälfte heiß waschen, abtrocknen und die Schale fein abreiben. Den Quark mit dem restlichen Mineralwasser (2 EL) und der Zitronenschale in einer Schüssel glatt rühren.",
+   "Das Öl in einer großen beschichteten Pfanne erhitzen. Mithilfe eines Esslöffels 6 kleine Teigportionen als Pancakes in die Pfanne setzen und bei mittlerer Hitze braten. Die Pancakes wenden, wenn sie fast gestockt und an der Unterseite gebräunt sind, und die andere Seite ebenfalls goldbraun braten.",
+   "Die Pancakes mit dem Zitronenquark und den Beeren auf Tellern anrichten."
+  ],
+  "notes": [
+   "Zubereitung 20 Minuten, dazu 30 Minuten Quellzeit für den Teig.",
+   "Laut Buch pro Portion ca. 480 kcal, 23 g Eiweiß, 15 g Fett, 60 g Kohlenhydrate.",
+   "Die Vanille steht in der Zutatenliste, im Text aber nicht: am besten in den Zitronenquark rühren.",
+   "Tipp: Beeren gelten zu Recht als heimisches Superfood. Ihr großes Plus: Sie strotzen nur so vor Nährstoffen, sind dabei aber zuckerarm und liefern kaum Kalorien. In den kleinen Früchten steckt vor allem viel Vitamin C, dazu noch Eisen, Kalium und reichlich sekundäre Pflanzenstoffe, die unsere Zellen vor freien Radikalen schützen und das Immunsystem stärken."
+  ],
+  "kcal": "480 kcal",
+  "img": "img/vollkorn-pancakes-quark.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch (S. 53)"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Frühstück“, S. 52"
+ },
+ {
+  "slug": "walnuss-hafer-baguette",
+  "name": "Walnuss-Hafer-Baguette",
+  "region": "Frühstück",
+  "also": [
+   "Backen & Süßes"
+  ],
+  "yld": 2,
+  "yunit": "Baguettes (à ca. 150 g, zusammen 20 Scheiben)",
+  "min": 40,
+  "tags": [
+   "Ofengericht",
+   "Vegan",
+   "Ballaststoffreich"
+  ],
+  "ing": [
+   "150 g zarte Haferflocken",
+   "150 g Dinkelvollkornmehl",
+   "125 g Dinkelmehl (Type 630)",
+   "1 TL Salz",
+   "10 g frische Hefe",
+   "200 ml lauwarmes Wasser",
+   "50 g Walnusskerne",
+   "Öl für die Frischhaltebox",
+   "Mehl zum Arbeiten und Bestäuben"
+  ],
+  "steps": [
+   "Haferflocken im Blitzhacker fein mahlen und mit Mehl und Salz in einer Rührschüssel mischen. Hefe in 200 ml lauwarmem Wasser auflösen, zur Mehlmischung geben und alles mit den Knethaken des Handrührgeräts etwa 5 Minuten verkneten. Teig an einem warmen Ort abgedeckt etwa 15 Minuten gehen lassen.",
+   "Walnüsse grob hacken. Nach dem Gehen zum Teig geben und etwa 5 Minuten unterkneten. Den Teig an einem warmen Ort abgedeckt nochmals 1 Stunde gehen lassen. Dann in einer geölten Frischhaltebox luftdicht verschlossen im Kühlschrank 1 Stunde gehen lassen. Ein Backblech mit Backpapier belegen.",
+   "Den Teig auf der leicht bemehlten Arbeitsfläche halbieren und zu 2 etwa 30 cm langen Baguettes formen. Die Brote auf das Blech legen und abgedeckt etwa 30 Minuten gehen lassen. Den Backofen auf 220 °C vorheizen, ein tiefes Backblech in die unterste Schiene schieben und mit ½ l heißem Wasser füllen.",
+   "Die Baguettes mit Mehl bestäuben, mehrmals schräg einschneiden und im Ofen auf der 2. Schiene von unten etwa 10 Minuten backen. Das Wasserblech entfernen und die Brote etwa 15 Minuten knusprig backen. Herausnehmen und auf einem Kuchengitter abkühlen lassen."
+  ],
+  "notes": [
+   "Zubereitung 40 Minuten, Gehen 2 ¾ Stunden, Backen 25 Minuten.",
+   "Laut Buch pro Scheibe (ca. 30 g) ca. 100 kcal, 3 g Eiweiß, 3 g Fett, 14 g Kohlenhydrate.",
+   "Tipp: Walnüsse sehen nicht nur aus wie kleine Gehirne, sie sind auch echtes „Brainfood“. Die in ihnen enthaltenen Omega-3-Fettsäuren fördern die Durchblutung des Gehirns und unterstützen die Kommunikation zwischen den Nervenzellen. In Kombination mit dem hochwertigen Eiweiß, das ebenfalls in den Nüssen steckt, steigern sie die Konzentrationsfähigkeit und sorgen für gute Laune."
+  ],
+  "img": "img/walnuss-hafer-baguette.jpg",
+  "credit": {
+   "text": "Foto aus dem Kochbuch (S. 55)"
+  },
+  "kind": "recipe",
+  "origin": "Buch",
+  "source": "Kochbuch, Kapitel „Frühstück“, S. 54"
  }
 ];
